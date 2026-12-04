@@ -1,22 +1,22 @@
 [
   {
-    "title": "Prelude 9B open European model",
-    "summary": "649 points | 160 comments on Hacker News",
+    "title": "Avoiding embarrassment is getting expensive",
+    "summary": "115 points | 62 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://openeurollm.eu/blog/prelude-announcement",
-    "date": "2026-12-03",
+    "url": "https://tornikeo.com/avoiding-embarrassment/",
+    "date": "2026-12-04",
     "tags": [
       "HN"
     ],
-    "hot": true,
+    "hot": false,
     "id": 1
   },
   {
-    "title": "How Far Behind Are Open-Weight Models?",
-    "summary": "430 points | 349 comments on Hacker News",
+    "title": "I quit big tech to build with AI",
+    "summary": "638 points | 309 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-    "date": "2026-12-03",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "date": "2026-12-04",
     "tags": [
       "HN"
     ],
@@ -24,10 +24,10 @@
     "id": 2
   },
   {
-    "title": "Rex is now available to everyone",
-    "summary": "508 points | 197 comments on Hacker News",
+    "title": "How far behind are open-weight models?",
+    "summary": "686 points | 550 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
     "date": "2026-12-03",
     "tags": [
       "HN"
@@ -36,10 +36,10 @@
     "id": 3
   },
   {
-    "title": "Laravel for COBOL",
-    "summary": "336 points | 110 comments on Hacker News",
+    "title": "Rex is now available to everyone",
+    "summary": "906 points | 303 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://github.com/pihedy/laravel-cobol",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
     "date": "2026-12-03",
     "tags": [
       "HN"
@@ -48,10 +48,10 @@
     "id": 4
   },
   {
-    "title": "Cloudflare will be fully post-quantum in 2027",
-    "summary": "702 points | 391 comments on Hacker News",
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "summary": "347 points | 78 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
     "date": "2026-12-03",
     "tags": [
       "HN"
@@ -60,10 +60,10 @@
     "id": 5
   },
   {
-    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
-    "summary": "365 points | 127 comments on Hacker News",
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "summary": "868 points | 430 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
     "date": "2026-12-03",
     "tags": [
       "HN"
@@ -72,23 +72,23 @@
     "id": 6
   },
   {
-    "title": "Launching S3 Wormhole",
-    "summary": "132 points | 36 comments on Hacker News",
+    "title": "Qwen4-35B-A3B",
+    "summary": "759 points | 173 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-    "date": "2026-12-02",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "date": "2026-12-04",
     "tags": [
       "HN"
     ],
-    "hot": false,
+    "hot": true,
     "id": 7
   },
   {
-    "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
-    "summary": "168 points | 54 comments on Hacker News",
+    "title": "Future of Software Is Open Source",
+    "summary": "115 points | 83 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://playground.archlang.uk/",
-    "date": "2026-11-30",
+    "url": "https://bexx.io/post/future-of-software-is-open-source/",
+    "date": "2026-12-04",
     "tags": [
       "HN"
     ],
@@ -96,11 +96,11 @@
     "id": 8
   },
   {
-    "title": "VoxFusion Command Mode",
-    "summary": "New product launch on Product Hunt: VoxFusion Command Mode",
+    "title": "MiniMax M4",
+    "summary": "New product launch on Product Hunt: MiniMax M4",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/voxfusion",
-    "date": "2026-12-02",
+    "url": "https://www.producthunt.com/products/minimax",
+    "date": "2026-12-04",
     "tags": [
       "Product Launch"
     ],
@@ -108,11 +108,11 @@
     "id": 9
   },
   {
-    "title": "CreateOS Sandbox OSS",
-    "summary": "New product launch on Product Hunt: CreateOS Sandbox OSS",
+    "title": "Otari by Mozilla AI",
+    "summary": "New product launch on Product Hunt: Otari by Mozilla AI",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/createos",
-    "date": "2026-12-01",
+    "url": "https://www.producthunt.com/products/mozilla-ai",
+    "date": "2026-07-02",
     "tags": [
       "Product Launch"
     ],
@@ -120,11 +120,11 @@
     "id": 10
   },
   {
-    "title": "hiCreator",
-    "summary": "New product launch on Product Hunt: hiCreator",
+    "title": "Deeta",
+    "summary": "New product launch on Product Hunt: Deeta",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/hicreator",
-    "date": "2026-11-23",
+    "url": "https://www.producthunt.com/products/deeta",
+    "date": "2026-12-03",
     "tags": [
       "Product Launch"
     ],
@@ -132,11 +132,11 @@
     "id": 11
   },
   {
-    "title": "Waku Agent",
-    "summary": "New product launch on Product Hunt: Waku Agent",
+    "title": "Doodle 1.0 for Windows",
+    "summary": "New product launch on Product Hunt: Doodle 1.0 for Windows",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/waku-one",
-    "date": "2026-12-02",
+    "url": "https://www.producthunt.com/products/doodle-5",
+    "date": "2026-12-04",
     "tags": [
       "Product Launch"
     ],
@@ -144,11 +144,11 @@
     "id": 12
   },
   {
-    "title": "Aera",
-    "summary": "New product launch on Product Hunt: Aera",
+    "title": "NotchOne",
+    "summary": "New product launch on Product Hunt: NotchOne",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/aera-browser",
-    "date": "2026-12-03",
+    "url": "https://www.producthunt.com/products/notchone",
+    "date": "2026-12-02",
     "tags": [
       "Product Launch"
     ],
@@ -156,10 +156,10 @@
     "id": 13
   },
   {
-    "title": "CLIPZO",
-    "summary": "New product launch on Product Hunt: CLIPZO",
+    "title": "MAI Transcribe 2.5",
+    "summary": "New product launch on Product Hunt: MAI Transcribe 2.5",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/clipzo",
+    "url": "https://www.producthunt.com/products/mai-image-2-3",
     "date": "2026-12-03",
     "tags": [
       "Product Launch"
@@ -168,21 +168,8 @@
     "id": 14
   },
   {
-    "title": "QuixiAI/nvdriver - No description",
-    "summary": "6277 stars | Rust | ",
-    "source": "GitHub Trending",
-    "url": "https://github.com/QuixiAI/nvdriver",
-    "date": "2026-11-27",
-    "tags": [
-      "GitHub",
-      "Rust"
-    ],
-    "hot": true,
-    "id": 15
-  },
-  {
     "title": "wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo",
-    "summary": "4806 stars | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "summary": "6588 stars | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "source": "GitHub Trending",
     "url": "https://github.com/wrong-nebula/forma",
     "date": "2026-12-02",
@@ -191,11 +178,11 @@
       "Rust"
     ],
     "hot": true,
-    "id": 16
+    "id": 15
   },
   {
     "title": "mxhm11cr/WSM - Run macOS applications on your Windows desktop, with a background runtime and in",
-    "summary": "2118 stars | C++ | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "summary": "2736 stars | C++ | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
     "source": "GitHub Trending",
     "url": "https://github.com/mxhm11cr/WSM",
     "date": "2026-12-02",
@@ -204,11 +191,11 @@
       "C++"
     ],
     "hot": true,
-    "id": 17
+    "id": 16
   },
   {
     "title": "Nwflower/Reims-Go - Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的",
-    "summary": "2011 stars | Go | Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "summary": "2186 stars | Go | Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
     "source": "GitHub Trending",
     "url": "https://github.com/Nwflower/Reims-Go",
     "date": "2026-11-28",
@@ -217,11 +204,11 @@
       "Go"
     ],
     "hot": true,
-    "id": 18
+    "id": 17
   },
   {
     "title": "lobomfz/VIctory-xmem - No description",
-    "summary": "1838 stars | Rust | ",
+    "summary": "1965 stars | Rust | ",
     "source": "GitHub Trending",
     "url": "https://github.com/lobomfz/VIctory-xmem",
     "date": "2026-11-28",
@@ -230,11 +217,24 @@
       "Rust"
     ],
     "hot": true,
+    "id": 18
+  },
+  {
+    "title": "paipiange/uncensored-nsfw-ai-zh - 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "summary": "1172 stars | HTML | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "source": "GitHub Trending",
+    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "date": "2026-12-01",
+    "tags": [
+      "GitHub",
+      "HTML"
+    ],
+    "hot": true,
     "id": 19
   },
   {
     "title": "Wangdev0/ebti - Open-source market event engine. Solana, Robinhood Chain, and file imports becom",
-    "summary": "1160 stars | TypeScript | Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+    "summary": "1159 stars | TypeScript | Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
     "source": "GitHub Trending",
     "url": "https://github.com/Wangdev0/ebti",
     "date": "2026-11-30",
@@ -324,6 +324,151 @@
     "id": 26
   },
   {
+    "title": "Prelude 9B open European model",
+    "summary": "649 points | 160 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "date": "2026-12-03",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 27
+  },
+  {
+    "title": "Laravel for COBOL",
+    "summary": "336 points | 110 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://github.com/pihedy/laravel-cobol",
+    "date": "2026-12-03",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 28
+  },
+  {
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+    "summary": "365 points | 127 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "date": "2026-12-03",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 29
+  },
+  {
+    "title": "Launching S3 Wormhole",
+    "summary": "132 points | 36 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+    "date": "2026-12-02",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 30
+  },
+  {
+    "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+    "summary": "168 points | 54 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://playground.archlang.uk/",
+    "date": "2026-11-30",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 31
+  },
+  {
+    "title": "VoxFusion Command Mode",
+    "summary": "New product launch on Product Hunt: VoxFusion Command Mode",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/voxfusion",
+    "date": "2026-12-02",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 32
+  },
+  {
+    "title": "CreateOS Sandbox OSS",
+    "summary": "New product launch on Product Hunt: CreateOS Sandbox OSS",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/createos",
+    "date": "2026-12-01",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 33
+  },
+  {
+    "title": "hiCreator",
+    "summary": "New product launch on Product Hunt: hiCreator",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/hicreator",
+    "date": "2026-11-23",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 34
+  },
+  {
+    "title": "Waku Agent",
+    "summary": "New product launch on Product Hunt: Waku Agent",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/waku-one",
+    "date": "2026-12-02",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 35
+  },
+  {
+    "title": "Aera",
+    "summary": "New product launch on Product Hunt: Aera",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/aera-browser",
+    "date": "2026-12-03",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 36
+  },
+  {
+    "title": "CLIPZO",
+    "summary": "New product launch on Product Hunt: CLIPZO",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/clipzo",
+    "date": "2026-12-03",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 37
+  },
+  {
+    "title": "QuixiAI/nvdriver - No description",
+    "summary": "6277 stars | Rust | ",
+    "source": "GitHub Trending",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "date": "2026-11-27",
+    "tags": [
+      "GitHub",
+      "Rust"
+    ],
+    "hot": true,
+    "id": 38
+  },
+  {
     "title": "NSA advises immediate transition to post-quantum cryptography",
     "summary": "786 points | 514 comments on Hacker News",
     "source": "Hacker News",
@@ -333,7 +478,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 27
+    "id": 39
   },
   {
     "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
@@ -345,7 +490,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 28
+    "id": 40
   },
   {
     "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
@@ -357,7 +502,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 29
+    "id": 41
   },
   {
     "title": "Don't Trust People Who Talk Like This",
@@ -369,7 +514,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 30
+    "id": 42
   },
   {
     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
@@ -381,7 +526,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 31
+    "id": 43
   },
   {
     "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
@@ -393,7 +538,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 32
+    "id": 44
   },
   {
     "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
@@ -405,7 +550,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 33
+    "id": 45
   },
   {
     "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
@@ -417,7 +562,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 34
+    "id": 46
   },
   {
     "title": "Wellows 2.0",
@@ -429,7 +574,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 35
+    "id": 47
   },
   {
     "title": "GWork",
@@ -441,7 +586,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 36
+    "id": 48
   },
   {
     "title": "Landbase",
@@ -453,7 +598,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 37
+    "id": 49
   },
   {
     "title": "Thrivea",
@@ -465,7 +610,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 38
+    "id": 50
   },
   {
     "title": "readywhen",
@@ -477,7 +622,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 39
+    "id": 51
   },
   {
     "title": "Localhero.ai",
@@ -489,7 +634,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 40
+    "id": 52
   },
   {
     "title": "gary23w/f-ck_data_brokers - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and",
@@ -502,7 +647,7 @@
       "Python"
     ],
     "hot": true,
-    "id": 41
+    "id": 53
   },
   {
     "title": "readmet3xt-lab/foxhound - A compatibility layer that runs Xbox Series (GDK) executables on Windows: consol",
@@ -515,7 +660,7 @@
       "Rust"
     ],
     "hot": true,
-    "id": 42
+    "id": 54
   },
   {
     "title": "sol1560/Captae - Local media downloader and library for macOS, Windows and Linux, with a browser ",
@@ -528,7 +673,7 @@
       "Rust"
     ],
     "hot": true,
-    "id": 43
+    "id": 55
   },
   {
     "title": "beautifulrem/tdl-next - A fast, resumable Telegram downloader, uploader and exporter, written in Rust. C",
@@ -541,7 +686,7 @@
       "Rust"
     ],
     "hot": true,
-    "id": 44
+    "id": 56
   },
   {
     "title": "The Pulse: Time to rethink software security because of AI?",
@@ -554,7 +699,7 @@
       "Career"
     ],
     "hot": false,
-    "id": 45
+    "id": 57
   },
   {
     "title": "Show HN: A GUI for polishing the text your coding agent writes",
@@ -566,7 +711,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 46
+    "id": 58
   },
   {
     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
@@ -578,7 +723,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 47
+    "id": 59
   },
   {
     "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
@@ -588,151 +733,6 @@
     "date": "2026-11-30",
     "tags": [
       "HN"
-    ],
-    "hot": true,
-    "id": 48
-  },
-  {
-    "title": "Hetzner Inference API",
-    "summary": "263 points | 95 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://www.hetzner.com/ai/inference-api/",
-    "date": "2026-12-01",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 49
-  },
-  {
-    "title": "CrowdGPT – A Collaboratively Trained AI",
-    "summary": "503 points | 193 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://www.crowdgpt.net/",
-    "date": "2026-11-30",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 50
-  },
-  {
-    "title": "Usb2shell: Root on Linux from a USB Plug-In",
-    "summary": "301 points | 128 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://usb2shell.com/",
-    "date": "2026-11-30",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 51
-  },
-  {
-    "title": "We Must Pace the Frontier, Part 2",
-    "summary": "532 points | 1063 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-    "date": "2026-11-30",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 52
-  },
-  {
-    "title": "A Visual Guide to Agent Harnesses",
-    "summary": "344 points | 57 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-    "date": "2026-11-30",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 53
-  },
-  {
-    "title": "Obvious",
-    "summary": "New product launch on Product Hunt: Obvious",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/obvious",
-    "date": "2026-11-26",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 54
-  },
-  {
-    "title": "Bare Page",
-    "summary": "New product launch on Product Hunt: Bare Page",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/bare-page",
-    "date": "2026-11-30",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 55
-  },
-  {
-    "title": "AdLab AI",
-    "summary": "New product launch on Product Hunt: AdLab AI",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/adlab-ai",
-    "date": "2026-11-23",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 56
-  },
-  {
-    "title": "keypaste",
-    "summary": "New product launch on Product Hunt: keypaste",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/keypaste-2",
-    "date": "2026-11-19",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 57
-  },
-  {
-    "title": "One",
-    "summary": "New product launch on Product Hunt: One",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/one-11",
-    "date": "2026-11-23",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 58
-  },
-  {
-    "title": "Gander",
-    "summary": "New product launch on Product Hunt: Gander",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/gander",
-    "date": "2026-10-13",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 59
-  },
-  {
-    "title": "trustno1-coder/VIctory-NVIDIA - VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X a",
-    "summary": "11235 stars | Rust | VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings ",
-    "source": "GitHub Trending",
-    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-    "date": "2026-11-25",
-    "tags": [
-      "GitHub",
-      "Rust"
     ],
     "hot": true,
     "id": 60
