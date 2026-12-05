@@ -1,21 +1,21 @@
 [
   {
-    "title": "Avoiding embarrassment is getting expensive",
-    "summary": "115 points | 62 comments on Hacker News",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "summary": "356 points | 147 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://tornikeo.com/avoiding-embarrassment/",
-    "date": "2026-12-04",
+    "url": "https://echo.ls/dots-cwc/",
+    "date": "2026-12-05",
     "tags": [
       "HN"
     ],
-    "hot": false,
+    "hot": true,
     "id": 1
   },
   {
-    "title": "I quit big tech to build with AI",
-    "summary": "638 points | 309 comments on Hacker News",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "summary": "825 points | 579 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://drawsolve.com/blog/building-with-ai",
+    "url": "https://an.dywa.ng/ecc.html",
     "date": "2026-12-04",
     "tags": [
       "HN"
@@ -24,11 +24,11 @@
     "id": 2
   },
   {
-    "title": "How far behind are open-weight models?",
-    "summary": "686 points | 550 comments on Hacker News",
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "summary": "458 points | 164 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-    "date": "2026-12-03",
+    "url": "https://cleanyour.tv",
+    "date": "2026-12-04",
     "tags": [
       "HN"
     ],
@@ -36,11 +36,11 @@
     "id": 3
   },
   {
-    "title": "Rex is now available to everyone",
-    "summary": "906 points | 303 comments on Hacker News",
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "summary": "419 points | 314 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-    "date": "2026-12-03",
+    "url": "https://blesswrong.com",
+    "date": "2026-12-04",
     "tags": [
       "HN"
     ],
@@ -48,11 +48,11 @@
     "id": 4
   },
   {
-    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-    "summary": "347 points | 78 comments on Hacker News",
+    "title": "Claude still falls for old jailbreak exploits",
+    "summary": "333 points | 188 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-    "date": "2026-12-03",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "date": "2026-12-04",
     "tags": [
       "HN"
     ],
@@ -60,11 +60,11 @@
     "id": 5
   },
   {
-    "title": "Cloudflare will be fully post-quantum in 2027",
-    "summary": "868 points | 430 comments on Hacker News",
+    "title": "Intellectual Debt After Generative AI",
+    "summary": "522 points | 362 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://blog.cloudflare.com/project-quantum-leap/",
-    "date": "2026-12-03",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "date": "2026-12-04",
     "tags": [
       "HN"
     ],
@@ -72,35 +72,35 @@
     "id": 6
   },
   {
-    "title": "Qwen4-35B-A3B",
-    "summary": "759 points | 173 comments on Hacker News",
+    "title": "Open Source Volumetric Capture",
+    "summary": "142 points | 1 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "date": "2026-12-04",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 7
-  },
-  {
-    "title": "Future of Software Is Open Source",
-    "summary": "115 points | 83 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://bexx.io/post/future-of-software-is-open-source/",
+    "url": "https://ritmps.github.io/chumps/",
     "date": "2026-12-04",
     "tags": [
       "HN"
     ],
     "hot": false,
+    "id": 7
+  },
+  {
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
+    "summary": "349 points | 157 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "date": "2026-12-04",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
     "id": 8
   },
   {
-    "title": "MiniMax M4",
-    "summary": "New product launch on Product Hunt: MiniMax M4",
+    "title": "Ripply Notes",
+    "summary": "New product launch on Product Hunt: Ripply Notes",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/minimax",
-    "date": "2026-12-04",
+    "url": "https://www.producthunt.com/products/ripply-notes",
+    "date": "2026-12-03",
     "tags": [
       "Product Launch"
     ],
@@ -120,10 +120,10 @@
     "id": 10
   },
   {
-    "title": "Deeta",
-    "summary": "New product launch on Product Hunt: Deeta",
+    "title": "Notchy",
+    "summary": "New product launch on Product Hunt: Notchy",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/deeta",
+    "url": "https://www.producthunt.com/products/notchy-2",
     "date": "2026-12-03",
     "tags": [
       "Product Launch"
@@ -132,11 +132,11 @@
     "id": 11
   },
   {
-    "title": "Doodle 1.0 for Windows",
-    "summary": "New product launch on Product Hunt: Doodle 1.0 for Windows",
+    "title": "Padistry",
+    "summary": "New product launch on Product Hunt: Padistry",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/doodle-5",
-    "date": "2026-12-04",
+    "url": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
+    "date": "2026-12-03",
     "tags": [
       "Product Launch"
     ],
@@ -144,11 +144,11 @@
     "id": 12
   },
   {
-    "title": "NotchOne",
-    "summary": "New product launch on Product Hunt: NotchOne",
+    "title": "Mikama for Stripe",
+    "summary": "New product launch on Product Hunt: Mikama for Stripe",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/notchone",
-    "date": "2026-12-02",
+    "url": "https://www.producthunt.com/products/mikama-for-stripe",
+    "date": "2026-11-04",
     "tags": [
       "Product Launch"
     ],
@@ -156,11 +156,11 @@
     "id": 13
   },
   {
-    "title": "MAI Transcribe 2.5",
-    "summary": "New product launch on Product Hunt: MAI Transcribe 2.5",
+    "title": "MiniMax M4",
+    "summary": "New product launch on Product Hunt: MiniMax M4",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/mai-image-2-3",
-    "date": "2026-12-03",
+    "url": "https://www.producthunt.com/products/minimax",
+    "date": "2026-12-04",
     "tags": [
       "Product Launch"
     ],
@@ -169,7 +169,7 @@
   },
   {
     "title": "wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo",
-    "summary": "6588 stars | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "summary": "8015 stars | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "source": "GitHub Trending",
     "url": "https://github.com/wrong-nebula/forma",
     "date": "2026-12-02",
@@ -182,7 +182,7 @@
   },
   {
     "title": "mxhm11cr/WSM - Run macOS applications on your Windows desktop, with a background runtime and in",
-    "summary": "2736 stars | C++ | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "summary": "3307 stars | C++ | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
     "source": "GitHub Trending",
     "url": "https://github.com/mxhm11cr/WSM",
     "date": "2026-12-02",
@@ -194,34 +194,21 @@
     "id": 16
   },
   {
-    "title": "Nwflower/Reims-Go - Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的",
-    "summary": "2186 stars | Go | Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "title": "luka0x12/Lyra - A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us",
+    "summary": "1454 stars | Python | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
     "source": "GitHub Trending",
-    "url": "https://github.com/Nwflower/Reims-Go",
-    "date": "2026-11-28",
+    "url": "https://github.com/luka0x12/Lyra",
+    "date": "2026-12-02",
     "tags": [
       "GitHub",
-      "Go"
+      "Python"
     ],
     "hot": true,
     "id": 17
   },
   {
-    "title": "lobomfz/VIctory-xmem - No description",
-    "summary": "1965 stars | Rust | ",
-    "source": "GitHub Trending",
-    "url": "https://github.com/lobomfz/VIctory-xmem",
-    "date": "2026-11-28",
-    "tags": [
-      "GitHub",
-      "Rust"
-    ],
-    "hot": true,
-    "id": 18
-  },
-  {
     "title": "paipiange/uncensored-nsfw-ai-zh - 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-    "summary": "1172 stars | HTML | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "summary": "1224 stars | HTML | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
     "source": "GitHub Trending",
     "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
     "date": "2026-12-01",
@@ -230,17 +217,30 @@
       "HTML"
     ],
     "hot": true,
-    "id": 19
+    "id": 18
   },
   {
     "title": "Wangdev0/ebti - Open-source market event engine. Solana, Robinhood Chain, and file imports becom",
-    "summary": "1159 stars | TypeScript | Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+    "summary": "1161 stars | TypeScript | Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
     "source": "GitHub Trending",
     "url": "https://github.com/Wangdev0/ebti",
     "date": "2026-11-30",
     "tags": [
       "GitHub",
       "TypeScript"
+    ],
+    "hot": true,
+    "id": 19
+  },
+  {
+    "title": "EchoStretch/kstuff-ng - No description",
+    "summary": "1118 stars | C | ",
+    "source": "GitHub Trending",
+    "url": "https://github.com/EchoStretch/kstuff-ng",
+    "date": "2026-11-30",
+    "tags": [
+      "GitHub",
+      "C"
     ],
     "hot": true,
     "id": 20
@@ -324,6 +324,176 @@
     "id": 26
   },
   {
+    "title": "Avoiding embarrassment is getting expensive",
+    "summary": "115 points | 62 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://tornikeo.com/avoiding-embarrassment/",
+    "date": "2026-12-04",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 27
+  },
+  {
+    "title": "I quit big tech to build with AI",
+    "summary": "638 points | 309 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "date": "2026-12-04",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 28
+  },
+  {
+    "title": "How far behind are open-weight models?",
+    "summary": "686 points | 550 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "date": "2026-12-03",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 29
+  },
+  {
+    "title": "Rex is now available to everyone",
+    "summary": "906 points | 303 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "date": "2026-12-03",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 30
+  },
+  {
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "summary": "347 points | 78 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "date": "2026-12-03",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 31
+  },
+  {
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "summary": "868 points | 430 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "date": "2026-12-03",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 32
+  },
+  {
+    "title": "Qwen4-35B-A3B",
+    "summary": "759 points | 173 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "date": "2026-12-04",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 33
+  },
+  {
+    "title": "Future of Software Is Open Source",
+    "summary": "115 points | 83 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://bexx.io/post/future-of-software-is-open-source/",
+    "date": "2026-12-04",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 34
+  },
+  {
+    "title": "Deeta",
+    "summary": "New product launch on Product Hunt: Deeta",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/deeta",
+    "date": "2026-12-03",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 35
+  },
+  {
+    "title": "Doodle 1.0 for Windows",
+    "summary": "New product launch on Product Hunt: Doodle 1.0 for Windows",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/doodle-5",
+    "date": "2026-12-04",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 36
+  },
+  {
+    "title": "NotchOne",
+    "summary": "New product launch on Product Hunt: NotchOne",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/notchone",
+    "date": "2026-12-02",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 37
+  },
+  {
+    "title": "MAI Transcribe 2.5",
+    "summary": "New product launch on Product Hunt: MAI Transcribe 2.5",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/mai-image-2-3",
+    "date": "2026-12-03",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 38
+  },
+  {
+    "title": "Nwflower/Reims-Go - Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的",
+    "summary": "2186 stars | Go | Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Nwflower/Reims-Go",
+    "date": "2026-11-28",
+    "tags": [
+      "GitHub",
+      "Go"
+    ],
+    "hot": true,
+    "id": 39
+  },
+  {
+    "title": "lobomfz/VIctory-xmem - No description",
+    "summary": "1965 stars | Rust | ",
+    "source": "GitHub Trending",
+    "url": "https://github.com/lobomfz/VIctory-xmem",
+    "date": "2026-11-28",
+    "tags": [
+      "GitHub",
+      "Rust"
+    ],
+    "hot": true,
+    "id": 40
+  },
+  {
     "title": "Prelude 9B open European model",
     "summary": "649 points | 160 comments on Hacker News",
     "source": "Hacker News",
@@ -333,7 +503,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 27
+    "id": 41
   },
   {
     "title": "Laravel for COBOL",
@@ -345,7 +515,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 28
+    "id": 42
   },
   {
     "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
@@ -357,7 +527,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 29
+    "id": 43
   },
   {
     "title": "Launching S3 Wormhole",
@@ -369,7 +539,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 30
+    "id": 44
   },
   {
     "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
@@ -381,7 +551,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 31
+    "id": 45
   },
   {
     "title": "VoxFusion Command Mode",
@@ -393,7 +563,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 32
+    "id": 46
   },
   {
     "title": "CreateOS Sandbox OSS",
@@ -405,7 +575,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 33
+    "id": 47
   },
   {
     "title": "hiCreator",
@@ -417,7 +587,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 34
+    "id": 48
   },
   {
     "title": "Waku Agent",
@@ -429,7 +599,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 35
+    "id": 49
   },
   {
     "title": "Aera",
@@ -441,7 +611,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 36
+    "id": 50
   },
   {
     "title": "CLIPZO",
@@ -453,7 +623,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 37
+    "id": 51
   },
   {
     "title": "QuixiAI/nvdriver - No description",
@@ -466,7 +636,7 @@
       "Rust"
     ],
     "hot": true,
-    "id": 38
+    "id": 52
   },
   {
     "title": "NSA advises immediate transition to post-quantum cryptography",
@@ -478,7 +648,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 39
+    "id": 53
   },
   {
     "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
@@ -490,7 +660,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 40
+    "id": 54
   },
   {
     "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
@@ -502,7 +672,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 41
+    "id": 55
   },
   {
     "title": "Don't Trust People Who Talk Like This",
@@ -514,7 +684,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 42
+    "id": 56
   },
   {
     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
@@ -526,7 +696,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 43
+    "id": 57
   },
   {
     "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
@@ -538,7 +708,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 44
+    "id": 58
   },
   {
     "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
@@ -550,7 +720,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 45
+    "id": 59
   },
   {
     "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
@@ -562,179 +732,6 @@
       "HN"
     ],
     "hot": false,
-    "id": 46
-  },
-  {
-    "title": "Wellows 2.0",
-    "summary": "New product launch on Product Hunt: Wellows 2.0",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/wellows-3",
-    "date": "2026-11-27",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 47
-  },
-  {
-    "title": "GWork",
-    "summary": "New product launch on Product Hunt: GWork",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/gptbots-ai",
-    "date": "2026-11-27",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 48
-  },
-  {
-    "title": "Landbase",
-    "summary": "New product launch on Product Hunt: Landbase",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/landbase",
-    "date": "2026-11-18",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 49
-  },
-  {
-    "title": "Thrivea",
-    "summary": "New product launch on Product Hunt: Thrivea",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/thrivea",
-    "date": "2026-11-20",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 50
-  },
-  {
-    "title": "readywhen",
-    "summary": "New product launch on Product Hunt: readywhen",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/readywhen",
-    "date": "2026-11-25",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 51
-  },
-  {
-    "title": "Localhero.ai",
-    "summary": "New product launch on Product Hunt: Localhero.ai",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/localhero-ai",
-    "date": "2026-11-23",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 52
-  },
-  {
-    "title": "gary23w/f-ck_data_brokers - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and",
-    "summary": "3993 stars | Python | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-    "source": "GitHub Trending",
-    "url": "https://github.com/gary23w/f-ck_data_brokers",
-    "date": "2026-11-26",
-    "tags": [
-      "GitHub",
-      "Python"
-    ],
-    "hot": true,
-    "id": 53
-  },
-  {
-    "title": "readmet3xt-lab/foxhound - A compatibility layer that runs Xbox Series (GDK) executables on Windows: consol",
-    "summary": "3203 stars | Rust | A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, au",
-    "source": "GitHub Trending",
-    "url": "https://github.com/readmet3xt-lab/foxhound",
-    "date": "2026-11-26",
-    "tags": [
-      "GitHub",
-      "Rust"
-    ],
-    "hot": true,
-    "id": 54
-  },
-  {
-    "title": "sol1560/Captae - Local media downloader and library for macOS, Windows and Linux, with a browser ",
-    "summary": "1767 stars | Rust | Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-    "source": "GitHub Trending",
-    "url": "https://github.com/sol1560/Captae",
-    "date": "2026-11-26",
-    "tags": [
-      "GitHub",
-      "Rust"
-    ],
-    "hot": true,
-    "id": 55
-  },
-  {
-    "title": "beautifulrem/tdl-next - A fast, resumable Telegram downloader, uploader and exporter, written in Rust. C",
-    "summary": "1729 stars | Rust | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-    "source": "GitHub Trending",
-    "url": "https://github.com/beautifulrem/tdl-next",
-    "date": "2026-11-26",
-    "tags": [
-      "GitHub",
-      "Rust"
-    ],
-    "hot": true,
-    "id": 56
-  },
-  {
-    "title": "The Pulse: Time to rethink software security because of AI?",
-    "summary": "A month’s worth of security breaches in a single day – will things get worse before they improve?",
-    "source": "Pragmatic Engineer",
-    "url": "https://blog.pragmaticengineer.com/the-pulse-time-to-rethink-software-security-because-of-ai/",
-    "date": "2026-10-30",
-    "tags": [
-      "Tech",
-      "Career"
-    ],
-    "hot": false,
-    "id": 57
-  },
-  {
-    "title": "Show HN: A GUI for polishing the text your coding agent writes",
-    "summary": "23 points | 7 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://draftmux.raine.dev/",
-    "date": "2026-12-01",
-    "tags": [
-      "HN"
-    ],
-    "hot": false,
-    "id": 58
-  },
-  {
-    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-    "summary": "704 points | 352 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://cirg.org/statements/1/",
-    "date": "2026-11-30",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 59
-  },
-  {
-    "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-    "summary": "490 points | 344 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-    "date": "2026-11-30",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
     "id": 60
   }
 ]
