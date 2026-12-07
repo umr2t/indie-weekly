@@ -1,10 +1,10 @@
 [
   {
-    "title": "Owls in Towels",
-    "summary": "339 points | 36 comments on Hacker News",
+    "title": "Making open-source models reliable research assistants for mathematicians",
+    "summary": "831 points | 302 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://owlsintowels.org/",
-    "date": "2026-12-04",
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "date": "2026-12-06",
     "tags": [
       "HN"
     ],
@@ -12,23 +12,23 @@
     "id": 1
   },
   {
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "summary": "987 points | 697 comments on Hacker News",
+    "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+    "summary": "139 points | 39 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "date": "2026-12-05",
+    "url": "https://github.com/matu6968/open-mt7601u-fw",
+    "date": "2026-12-06",
     "tags": [
       "HN"
     ],
-    "hot": true,
+    "hot": false,
     "id": 2
   },
   {
-    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-    "summary": "583 points | 291 comments on Hacker News",
+    "title": "Cracking the cryptogram in a Zürich law firm's window",
+    "summary": "465 points | 76 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-    "date": "2026-12-05",
+    "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+    "date": "2026-12-06",
     "tags": [
       "HN"
     ],
@@ -36,11 +36,11 @@
     "id": 3
   },
   {
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "summary": "356 points | 127 comments on Hacker News",
+    "title": "I randomly started caring about coconut water",
+    "summary": "385 points | 263 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://mistral.ai/products/vibe/",
-    "date": "2026-12-05",
+    "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+    "date": "2026-12-01",
     "tags": [
       "HN"
     ],
@@ -48,11 +48,11 @@
     "id": 4
   },
   {
-    "title": "Your Attention Costs $100k",
-    "summary": "1098 points | 458 comments on Hacker News",
+    "title": "LLM UI smells and how to avoid them",
+    "summary": "856 points | 293 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://tornikeo.com/your-attention-costs-100k/",
-    "date": "2026-12-05",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "date": "2026-12-06",
     "tags": [
       "HN"
     ],
@@ -60,47 +60,47 @@
     "id": 5
   },
   {
-    "title": "Automono",
-    "summary": "New product launch on Product Hunt: Automono",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/automono",
-    "date": "2026-11-18",
+    "title": "Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired",
+    "summary": "40 points | 7 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+    "date": "2026-12-07",
     "tags": [
-      "Product Launch"
+      "HN"
     ],
     "hot": false,
     "id": 6
   },
   {
-    "title": "Marsell",
-    "summary": "New product launch on Product Hunt: Marsell",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/marsell",
-    "date": "2026-10-27",
+    "title": "Show HN: German Enigma Machine Walkthrough",
+    "summary": "100 points | 9 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://raemond.com/enigma/",
+    "date": "2026-12-06",
     "tags": [
-      "Product Launch"
+      "HN"
     ],
     "hot": false,
     "id": 7
   },
   {
-    "title": "CybeDefend Open Source",
-    "summary": "New product launch on Product Hunt: CybeDefend Open Source",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/cybedefend",
-    "date": "2026-11-09",
+    "title": "The Arraylist That Never Moves",
+    "summary": "18 points | 3 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html",
+    "date": "2026-12-04",
     "tags": [
-      "Product Launch"
+      "HN"
     ],
     "hot": false,
     "id": 8
   },
   {
-    "title": "Toat",
-    "summary": "New product launch on Product Hunt: Toat",
+    "title": "Ultramock",
+    "summary": "New product launch on Product Hunt: Ultramock",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/toat",
-    "date": "2026-12-02",
+    "url": "https://www.producthunt.com/products/ultramock",
+    "date": "2026-11-17",
     "tags": [
       "Product Launch"
     ],
@@ -108,11 +108,11 @@
     "id": 9
   },
   {
-    "title": "Backup Atlas",
-    "summary": "New product launch on Product Hunt: Backup Atlas",
+    "title": "Mira",
+    "summary": "New product launch on Product Hunt: Mira",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/backup-atlas",
-    "date": "2026-11-30",
+    "url": "https://www.producthunt.com/products/mirasim",
+    "date": "2026-11-18",
     "tags": [
       "Product Launch"
     ],
@@ -120,11 +120,11 @@
     "id": 10
   },
   {
-    "title": "DockDoor Pro",
-    "summary": "New product launch on Product Hunt: DockDoor Pro",
+    "title": "HeyDock",
+    "summary": "New product launch on Product Hunt: HeyDock",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/dockdoor-pro",
-    "date": "2026-12-02",
+    "url": "https://www.producthunt.com/products/heydock",
+    "date": "2026-11-29",
     "tags": [
       "Product Launch"
     ],
@@ -132,8 +132,44 @@
     "id": 11
   },
   {
+    "title": "Rex by Superlogical",
+    "summary": "New product launch on Product Hunt: Rex by Superlogical",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/superlogical",
+    "date": "2026-12-04",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 12
+  },
+  {
+    "title": "musicrank",
+    "summary": "New product launch on Product Hunt: musicrank",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/musicrank",
+    "date": "2026-11-23",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 13
+  },
+  {
+    "title": "Human Required",
+    "summary": "New product launch on Product Hunt: Human Required",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/human-required",
+    "date": "2026-11-24",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 14
+  },
+  {
     "title": "wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo",
-    "summary": "10069 stars | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "summary": "11533 stars | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "source": "GitHub Trending",
     "url": "https://github.com/wrong-nebula/forma",
     "date": "2026-12-02",
@@ -142,11 +178,24 @@
       "Rust"
     ],
     "hot": true,
-    "id": 12
+    "id": 15
+  },
+  {
+    "title": "larpcity/larp - larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l",
+    "summary": "6449 stars | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/larpcity/larp",
+    "date": "2026-12-05",
+    "tags": [
+      "GitHub",
+      "HLSL"
+    ],
+    "hot": true,
+    "id": 16
   },
   {
     "title": "mxhm11cr/WSM - Run macOS applications on your Windows desktop, with a background runtime and in",
-    "summary": "3829 stars | C++ | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "summary": "4567 stars | C++ | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
     "source": "GitHub Trending",
     "url": "https://github.com/mxhm11cr/WSM",
     "date": "2026-12-02",
@@ -155,24 +204,11 @@
       "C++"
     ],
     "hot": true,
-    "id": 13
-  },
-  {
-    "title": "gamingwithhomie/larp - larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l",
-    "summary": "2731 stars | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-    "source": "GitHub Trending",
-    "url": "https://github.com/gamingwithhomie/larp",
-    "date": "2026-12-05",
-    "tags": [
-      "GitHub",
-      "HLSL"
-    ],
-    "hot": true,
-    "id": 14
+    "id": 17
   },
   {
     "title": "openai/mcpfs - MCP Filesystem Tools",
-    "summary": "1866 stars | Rust | MCP Filesystem Tools",
+    "summary": "2636 stars | Rust | MCP Filesystem Tools",
     "source": "GitHub Trending",
     "url": "https://github.com/openai/mcpfs",
     "date": "2026-12-01",
@@ -181,11 +217,11 @@
       "Rust"
     ],
     "hot": true,
-    "id": 15
+    "id": 18
   },
   {
     "title": "luka0x12/Lyra - A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us",
-    "summary": "1652 stars | Python | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "summary": "1740 stars | Python | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
     "source": "GitHub Trending",
     "url": "https://github.com/luka0x12/Lyra",
     "date": "2026-12-02",
@@ -194,20 +230,20 @@
       "Python"
     ],
     "hot": true,
-    "id": 16
+    "id": 19
   },
   {
-    "title": "paipiange/uncensored-nsfw-ai-zh - 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-    "summary": "1265 stars | HTML | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "title": "okimesem1983/blender-ai-mcp-addon - AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent w",
+    "summary": "1579 stars | Unknown | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for",
     "source": "GitHub Trending",
-    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-    "date": "2026-12-01",
+    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+    "date": "2026-12-04",
     "tags": [
       "GitHub",
-      "HTML"
+      "Code"
     ],
     "hot": true,
-    "id": 17
+    "id": 20
   },
   {
     "title": "#283 – Making $8k/mo Targeting $100M/yr with Lukas and Liz Hermann of StageTimer.io",
@@ -220,7 +256,7 @@
       "Indie Dev"
     ],
     "hot": false,
-    "id": 18
+    "id": 21
   },
   {
     "title": "#282 – Media vs Tech, Twitter Monsters, and Making Millions From Content with Steph Smith of a16z",
@@ -233,7 +269,7 @@
       "Indie Dev"
     ],
     "hot": false,
-    "id": 19
+    "id": 22
   },
   {
     "title": "#281 – Seth Godin on Indie Hacking, Doing Hard Things, and Finding Significance in a Changing World",
@@ -246,7 +282,7 @@
       "Indie Dev"
     ],
     "hot": false,
-    "id": 20
+    "id": 23
   },
   {
     "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
@@ -259,7 +295,7 @@
       "Career"
     ],
     "hot": false,
-    "id": 21
+    "id": 24
   },
   {
     "title": "The Pulse: What can we learn from the Railway hack?",
@@ -272,7 +308,7 @@
       "Career"
     ],
     "hot": false,
-    "id": 22
+    "id": 25
   },
   {
     "title": "The Pulse: Details of incident.io’s AI spend",
@@ -285,7 +321,165 @@
       "Career"
     ],
     "hot": false,
-    "id": 23
+    "id": 26
+  },
+  {
+    "title": "Owls in Towels",
+    "summary": "339 points | 36 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://owlsintowels.org/",
+    "date": "2026-12-04",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 27
+  },
+  {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "summary": "987 points | 697 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "date": "2026-12-05",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 28
+  },
+  {
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "summary": "583 points | 291 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "date": "2026-12-05",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 29
+  },
+  {
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "summary": "356 points | 127 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://mistral.ai/products/vibe/",
+    "date": "2026-12-05",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 30
+  },
+  {
+    "title": "Your Attention Costs $100k",
+    "summary": "1098 points | 458 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://tornikeo.com/your-attention-costs-100k/",
+    "date": "2026-12-05",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 31
+  },
+  {
+    "title": "Automono",
+    "summary": "New product launch on Product Hunt: Automono",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/automono",
+    "date": "2026-11-18",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 32
+  },
+  {
+    "title": "Marsell",
+    "summary": "New product launch on Product Hunt: Marsell",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/marsell",
+    "date": "2026-10-27",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 33
+  },
+  {
+    "title": "CybeDefend Open Source",
+    "summary": "New product launch on Product Hunt: CybeDefend Open Source",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/cybedefend",
+    "date": "2026-11-09",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 34
+  },
+  {
+    "title": "Toat",
+    "summary": "New product launch on Product Hunt: Toat",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/toat",
+    "date": "2026-12-02",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 35
+  },
+  {
+    "title": "Backup Atlas",
+    "summary": "New product launch on Product Hunt: Backup Atlas",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/backup-atlas",
+    "date": "2026-11-30",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 36
+  },
+  {
+    "title": "DockDoor Pro",
+    "summary": "New product launch on Product Hunt: DockDoor Pro",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/dockdoor-pro",
+    "date": "2026-12-02",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 37
+  },
+  {
+    "title": "gamingwithhomie/larp - larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l",
+    "summary": "2731 stars | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/gamingwithhomie/larp",
+    "date": "2026-12-05",
+    "tags": [
+      "GitHub",
+      "HLSL"
+    ],
+    "hot": true,
+    "id": 38
+  },
+  {
+    "title": "paipiange/uncensored-nsfw-ai-zh - 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "summary": "1265 stars | HTML | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "source": "GitHub Trending",
+    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "date": "2026-12-01",
+    "tags": [
+      "GitHub",
+      "HTML"
+    ],
+    "hot": true,
+    "id": 39
   },
   {
     "title": "My OpenAI Dot made a discovery without me asking",
@@ -297,7 +491,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 24
+    "id": 40
   },
   {
     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
@@ -309,7 +503,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 25
+    "id": 41
   },
   {
     "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
@@ -321,7 +515,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 26
+    "id": 42
   },
   {
     "title": "Into which trinitarian heresy hath ye fallen?",
@@ -333,7 +527,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 27
+    "id": 43
   },
   {
     "title": "Claude still falls for old jailbreak exploits",
@@ -345,7 +539,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 28
+    "id": 44
   },
   {
     "title": "Intellectual Debt After Generative AI",
@@ -357,7 +551,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 29
+    "id": 45
   },
   {
     "title": "Open Source Volumetric Capture",
@@ -369,7 +563,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 30
+    "id": 46
   },
   {
     "title": "I just heard from a reliable source that ECC P-256 was broken",
@@ -381,7 +575,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 31
+    "id": 47
   },
   {
     "title": "Ripply Notes",
@@ -393,7 +587,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 32
+    "id": 48
   },
   {
     "title": "Otari by Mozilla AI",
@@ -405,7 +599,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 33
+    "id": 49
   },
   {
     "title": "Notchy",
@@ -417,7 +611,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 34
+    "id": 50
   },
   {
     "title": "Padistry",
@@ -429,7 +623,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 35
+    "id": 51
   },
   {
     "title": "Mikama for Stripe",
@@ -441,7 +635,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 36
+    "id": 52
   },
   {
     "title": "MiniMax M4",
@@ -453,7 +647,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 37
+    "id": 53
   },
   {
     "title": "Wangdev0/ebti - Open-source market event engine. Solana, Robinhood Chain, and file imports becom",
@@ -466,7 +660,7 @@
       "TypeScript"
     ],
     "hot": true,
-    "id": 38
+    "id": 54
   },
   {
     "title": "EchoStretch/kstuff-ng - No description",
@@ -479,7 +673,7 @@
       "C"
     ],
     "hot": true,
-    "id": 39
+    "id": 55
   },
   {
     "title": "Avoiding embarrassment is getting expensive",
@@ -491,7 +685,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 40
+    "id": 56
   },
   {
     "title": "I quit big tech to build with AI",
@@ -503,7 +697,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 41
+    "id": 57
   },
   {
     "title": "How far behind are open-weight models?",
@@ -515,7 +709,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 42
+    "id": 58
   },
   {
     "title": "Rex is now available to everyone",
@@ -527,7 +721,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 43
+    "id": 59
   },
   {
     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
@@ -539,200 +733,6 @@
       "HN"
     ],
     "hot": true,
-    "id": 44
-  },
-  {
-    "title": "Cloudflare will be fully post-quantum in 2027",
-    "summary": "868 points | 430 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://blog.cloudflare.com/project-quantum-leap/",
-    "date": "2026-12-03",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 45
-  },
-  {
-    "title": "Qwen4-35B-A3B",
-    "summary": "759 points | 173 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "date": "2026-12-04",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 46
-  },
-  {
-    "title": "Future of Software Is Open Source",
-    "summary": "115 points | 83 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://bexx.io/post/future-of-software-is-open-source/",
-    "date": "2026-12-04",
-    "tags": [
-      "HN"
-    ],
-    "hot": false,
-    "id": 47
-  },
-  {
-    "title": "Deeta",
-    "summary": "New product launch on Product Hunt: Deeta",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/deeta",
-    "date": "2026-12-03",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 48
-  },
-  {
-    "title": "Doodle 1.0 for Windows",
-    "summary": "New product launch on Product Hunt: Doodle 1.0 for Windows",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/doodle-5",
-    "date": "2026-12-04",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 49
-  },
-  {
-    "title": "NotchOne",
-    "summary": "New product launch on Product Hunt: NotchOne",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/notchone",
-    "date": "2026-12-02",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 50
-  },
-  {
-    "title": "MAI Transcribe 2.5",
-    "summary": "New product launch on Product Hunt: MAI Transcribe 2.5",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/mai-image-2-3",
-    "date": "2026-12-03",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 51
-  },
-  {
-    "title": "Nwflower/Reims-Go - Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的",
-    "summary": "2186 stars | Go | Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-    "source": "GitHub Trending",
-    "url": "https://github.com/Nwflower/Reims-Go",
-    "date": "2026-11-28",
-    "tags": [
-      "GitHub",
-      "Go"
-    ],
-    "hot": true,
-    "id": 52
-  },
-  {
-    "title": "lobomfz/VIctory-xmem - No description",
-    "summary": "1965 stars | Rust | ",
-    "source": "GitHub Trending",
-    "url": "https://github.com/lobomfz/VIctory-xmem",
-    "date": "2026-11-28",
-    "tags": [
-      "GitHub",
-      "Rust"
-    ],
-    "hot": true,
-    "id": 53
-  },
-  {
-    "title": "Prelude 9B open European model",
-    "summary": "649 points | 160 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://openeurollm.eu/blog/prelude-announcement",
-    "date": "2026-12-03",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 54
-  },
-  {
-    "title": "Laravel for COBOL",
-    "summary": "336 points | 110 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://github.com/pihedy/laravel-cobol",
-    "date": "2026-12-03",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 55
-  },
-  {
-    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
-    "summary": "365 points | 127 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-    "date": "2026-12-03",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 56
-  },
-  {
-    "title": "Launching S3 Wormhole",
-    "summary": "132 points | 36 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-    "date": "2026-12-02",
-    "tags": [
-      "HN"
-    ],
-    "hot": false,
-    "id": 57
-  },
-  {
-    "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
-    "summary": "168 points | 54 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://playground.archlang.uk/",
-    "date": "2026-11-30",
-    "tags": [
-      "HN"
-    ],
-    "hot": false,
-    "id": 58
-  },
-  {
-    "title": "VoxFusion Command Mode",
-    "summary": "New product launch on Product Hunt: VoxFusion Command Mode",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/voxfusion",
-    "date": "2026-12-02",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 59
-  },
-  {
-    "title": "CreateOS Sandbox OSS",
-    "summary": "New product launch on Product Hunt: CreateOS Sandbox OSS",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/createos",
-    "date": "2026-12-01",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
     "id": 60
   }
 ]
