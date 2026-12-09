@@ -1,10 +1,10 @@
 [
   {
-    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-    "summary": "597 points | 139 comments on Hacker News",
+    "title": "Nano Banana 3",
+    "summary": "1019 points | 492 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-    "date": "2026-12-07",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "date": "2026-12-08",
     "tags": [
       "HN"
     ],
@@ -12,11 +12,11 @@
     "id": 1
   },
   {
-    "title": "They are vibecoding in the field",
-    "summary": "550 points | 304 comments on Hacker News",
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "summary": "329 points | 120 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-    "date": "2026-12-07",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "date": "2026-12-08",
     "tags": [
       "HN"
     ],
@@ -24,11 +24,11 @@
     "id": 2
   },
   {
-    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-    "summary": "356 points | 105 comments on Hacker News",
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "summary": "841 points | 560 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://cohere.com/blog/transcribe-2",
-    "date": "2026-12-07",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "date": "2026-12-08",
     "tags": [
       "HN"
     ],
@@ -36,11 +36,11 @@
     "id": 3
   },
   {
-    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-    "summary": "330 points | 72 comments on Hacker News",
+    "title": "Vega",
+    "summary": "389 points | 92 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://defyallchallenges.com/",
-    "date": "2026-12-07",
+    "url": "https://www.nianticspatial.com/blog/vega",
+    "date": "2026-12-08",
     "tags": [
       "HN"
     ],
@@ -48,11 +48,11 @@
     "id": 4
   },
   {
-    "title": "Small acts of kindness matter more than you think (2023)",
-    "summary": "359 points | 213 comments on Hacker News",
+    "title": "State of AI, 2026",
+    "summary": "437 points | 148 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-    "date": "2026-12-07",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "date": "2026-12-08",
     "tags": [
       "HN"
     ],
@@ -60,11 +60,11 @@
     "id": 5
   },
   {
-    "title": "Critical Vulnerability Chain in TeamViewer Clients",
-    "summary": "550 points | 149 comments on Hacker News",
+    "title": "Local LLM development is here?",
+    "summary": "346 points | 324 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-    "date": "2026-12-07",
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "date": "2026-12-08",
     "tags": [
       "HN"
     ],
@@ -72,11 +72,11 @@
     "id": 6
   },
   {
-    "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
-    "summary": "58 points | 14 comments on Hacker News",
+    "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
+    "summary": "58 points | 10 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://postbirdapp.com/",
-    "date": "2026-12-08",
+    "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
+    "date": "2026-12-06",
     "tags": [
       "HN"
     ],
@@ -84,11 +84,11 @@
     "id": 7
   },
   {
-    "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-    "summary": "547 points | 182 comments on Hacker News",
+    "title": "The EU is sneaking Chat Control through the backdoor",
+    "summary": "823 points | 307 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-    "date": "2026-12-07",
+    "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+    "date": "2026-12-08",
     "tags": [
       "HN"
     ],
@@ -96,10 +96,10 @@
     "id": 8
   },
   {
-    "title": "Postatron",
-    "summary": "New product launch on Product Hunt: Postatron",
+    "title": "GrowDesk",
+    "summary": "New product launch on Product Hunt: GrowDesk",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/postatron",
+    "url": "https://www.producthunt.com/products/growdesk",
     "date": "2026-12-07",
     "tags": [
       "Product Launch"
@@ -108,11 +108,11 @@
     "id": 9
   },
   {
-    "title": "ResolveX",
-    "summary": "New product launch on Product Hunt: ResolveX",
+    "title": "Haiva Companion",
+    "summary": "New product launch on Product Hunt: Haiva Companion",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/resolvex",
-    "date": "2026-12-07",
+    "url": "https://www.producthunt.com/products/haiva",
+    "date": "2026-12-03",
     "tags": [
       "Product Launch"
     ],
@@ -120,11 +120,11 @@
     "id": 10
   },
   {
-    "title": "Exaflop by Luminal",
-    "summary": "New product launch on Product Hunt: Exaflop by Luminal",
+    "title": "Mistral Crashtral",
+    "summary": "New product launch on Product Hunt: Mistral Crashtral",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/exaflop-by-luminal",
-    "date": "2026-12-08",
+    "url": "https://www.producthunt.com/products/mistral-7b",
+    "date": "2026-12-03",
     "tags": [
       "Product Launch"
     ],
@@ -132,11 +132,11 @@
     "id": 11
   },
   {
-    "title": "OpenBorg",
-    "summary": "New product launch on Product Hunt: OpenBorg",
+    "title": "Kindle Author Notes",
+    "summary": "New product launch on Product Hunt: Kindle Author Notes",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/openborg",
-    "date": "2026-12-01",
+    "url": "https://www.producthunt.com/products/kindle-2026",
+    "date": "2026-12-08",
     "tags": [
       "Product Launch"
     ],
@@ -144,11 +144,11 @@
     "id": 12
   },
   {
-    "title": "ArchLang",
-    "summary": "New product launch on Product Hunt: ArchLang",
+    "title": "Mina 2.0",
+    "summary": "New product launch on Product Hunt: Mina 2.0",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/archlang",
-    "date": "2026-12-07",
+    "url": "https://www.producthunt.com/products/mina-meeting-assistant",
+    "date": "2026-12-04",
     "tags": [
       "Product Launch"
     ],
@@ -156,11 +156,11 @@
     "id": 13
   },
   {
-    "title": "Pen Buddy",
-    "summary": "New product launch on Product Hunt: Pen Buddy",
+    "title": "Doan",
+    "summary": "New product launch on Product Hunt: Doan",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/pen-buddy",
-    "date": "2026-10-28",
+    "url": "https://www.producthunt.com/products/doan",
+    "date": "2026-12-08",
     "tags": [
       "Product Launch"
     ],
@@ -168,21 +168,8 @@
     "id": 14
   },
   {
-    "title": "wrong-nebula/sculta - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo",
-    "summary": "13249 stars | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "source": "GitHub Trending",
-    "url": "https://github.com/wrong-nebula/sculta",
-    "date": "2026-12-02",
-    "tags": [
-      "GitHub",
-      "Rust"
-    ],
-    "hot": true,
-    "id": 15
-  },
-  {
     "title": "larpcity/larp - larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l",
-    "summary": "10180 stars | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "summary": "12787 stars | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
     "source": "GitHub Trending",
     "url": "https://github.com/larpcity/larp",
     "date": "2026-12-05",
@@ -191,24 +178,11 @@
       "HLSL"
     ],
     "hot": true,
-    "id": 16
-  },
-  {
-    "title": "mxhm11cr/WSM - Run macOS applications on your Windows desktop, with a background runtime and in",
-    "summary": "5318 stars | C++ | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-    "source": "GitHub Trending",
-    "url": "https://github.com/mxhm11cr/WSM",
-    "date": "2026-12-02",
-    "tags": [
-      "GitHub",
-      "C++"
-    ],
-    "hot": true,
-    "id": 17
+    "id": 15
   },
   {
     "title": "HKUDS/Game-Anything - Game-Anything: Play Games. Learn Anything",
-    "summary": "3025 stars | JavaScript | Game-Anything: Play Games. Learn Anything",
+    "summary": "3780 stars | JavaScript | Game-Anything: Play Games. Learn Anything",
     "source": "GitHub Trending",
     "url": "https://github.com/HKUDS/Game-Anything",
     "date": "2026-12-06",
@@ -217,11 +191,11 @@
       "JavaScript"
     ],
     "hot": true,
-    "id": 18
+    "id": 16
   },
   {
     "title": "MiniMax-AI/MFlashKV - No description",
-    "summary": "2015 stars | C++ | ",
+    "summary": "2485 stars | C++ | ",
     "source": "GitHub Trending",
     "url": "https://github.com/MiniMax-AI/MFlashKV",
     "date": "2026-12-05",
@@ -230,17 +204,43 @@
       "C++"
     ],
     "hot": true,
-    "id": 19
+    "id": 17
   },
   {
-    "title": "luka0x12/Lyra - A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us",
-    "summary": "1844 stars | Python | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "title": "xikhar/pixelcore - An Agent Skill for making pixel art games and animations",
+    "summary": "2089 stars | JavaScript | An Agent Skill for making pixel art games and animations",
     "source": "GitHub Trending",
-    "url": "https://github.com/luka0x12/Lyra",
-    "date": "2026-12-02",
+    "url": "https://github.com/xikhar/pixelcore",
+    "date": "2026-12-04",
+    "tags": [
+      "GitHub",
+      "JavaScript"
+    ],
+    "hot": true,
+    "id": 18
+  },
+  {
+    "title": "RitOnchain/awesome-claude-trading - Curated list of awesome Claude trading resources.",
+    "summary": "1846 stars | Python | Curated list of awesome Claude trading resources.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "date": "2026-12-08",
     "tags": [
       "GitHub",
       "Python"
+    ],
+    "hot": true,
+    "id": 19
+  },
+  {
+    "title": "sai2fast/zword - The reverse engineering engine built for AI agents. Decompile whole binaries in ",
+    "summary": "1544 stars | Rust | The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/sai2fast/zword",
+    "date": "2026-12-07",
+    "tags": [
+      "GitHub",
+      "Rust"
     ],
     "hot": true,
     "id": 20
@@ -324,6 +324,213 @@
     "id": 26
   },
   {
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "summary": "597 points | 139 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "date": "2026-12-07",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 27
+  },
+  {
+    "title": "They are vibecoding in the field",
+    "summary": "550 points | 304 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+    "date": "2026-12-07",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 28
+  },
+  {
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "summary": "356 points | 105 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "date": "2026-12-07",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 29
+  },
+  {
+    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+    "summary": "330 points | 72 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://defyallchallenges.com/",
+    "date": "2026-12-07",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 30
+  },
+  {
+    "title": "Small acts of kindness matter more than you think (2023)",
+    "summary": "359 points | 213 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+    "date": "2026-12-07",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 31
+  },
+  {
+    "title": "Critical Vulnerability Chain in TeamViewer Clients",
+    "summary": "550 points | 149 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "date": "2026-12-07",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 32
+  },
+  {
+    "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+    "summary": "58 points | 14 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://postbirdapp.com/",
+    "date": "2026-12-08",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 33
+  },
+  {
+    "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+    "summary": "547 points | 182 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+    "date": "2026-12-07",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 34
+  },
+  {
+    "title": "Postatron",
+    "summary": "New product launch on Product Hunt: Postatron",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/postatron",
+    "date": "2026-12-07",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 35
+  },
+  {
+    "title": "ResolveX",
+    "summary": "New product launch on Product Hunt: ResolveX",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/resolvex",
+    "date": "2026-12-07",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 36
+  },
+  {
+    "title": "Exaflop by Luminal",
+    "summary": "New product launch on Product Hunt: Exaflop by Luminal",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/exaflop-by-luminal",
+    "date": "2026-12-08",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 37
+  },
+  {
+    "title": "OpenBorg",
+    "summary": "New product launch on Product Hunt: OpenBorg",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/openborg",
+    "date": "2026-12-01",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 38
+  },
+  {
+    "title": "ArchLang",
+    "summary": "New product launch on Product Hunt: ArchLang",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/archlang",
+    "date": "2026-12-07",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 39
+  },
+  {
+    "title": "Pen Buddy",
+    "summary": "New product launch on Product Hunt: Pen Buddy",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/pen-buddy",
+    "date": "2026-10-28",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 40
+  },
+  {
+    "title": "wrong-nebula/sculta - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo",
+    "summary": "13249 stars | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "source": "GitHub Trending",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "date": "2026-12-02",
+    "tags": [
+      "GitHub",
+      "Rust"
+    ],
+    "hot": true,
+    "id": 41
+  },
+  {
+    "title": "mxhm11cr/WSM - Run macOS applications on your Windows desktop, with a background runtime and in",
+    "summary": "5318 stars | C++ | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "date": "2026-12-02",
+    "tags": [
+      "GitHub",
+      "C++"
+    ],
+    "hot": true,
+    "id": 42
+  },
+  {
+    "title": "luka0x12/Lyra - A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us",
+    "summary": "1844 stars | Python | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/luka0x12/Lyra",
+    "date": "2026-12-02",
+    "tags": [
+      "GitHub",
+      "Python"
+    ],
+    "hot": true,
+    "id": 43
+  },
+  {
     "title": "Making open-source models reliable research assistants for mathematicians",
     "summary": "831 points | 302 comments on Hacker News",
     "source": "Hacker News",
@@ -333,7 +540,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 27
+    "id": 44
   },
   {
     "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
@@ -345,7 +552,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 28
+    "id": 45
   },
   {
     "title": "Cracking the cryptogram in a Zürich law firm's window",
@@ -357,7 +564,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 29
+    "id": 46
   },
   {
     "title": "I randomly started caring about coconut water",
@@ -369,7 +576,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 30
+    "id": 47
   },
   {
     "title": "LLM UI smells and how to avoid them",
@@ -381,7 +588,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 31
+    "id": 48
   },
   {
     "title": "Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired",
@@ -393,7 +600,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 32
+    "id": 49
   },
   {
     "title": "Show HN: German Enigma Machine Walkthrough",
@@ -405,7 +612,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 33
+    "id": 50
   },
   {
     "title": "The Arraylist That Never Moves",
@@ -417,7 +624,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 34
+    "id": 51
   },
   {
     "title": "Ultramock",
@@ -429,7 +636,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 35
+    "id": 52
   },
   {
     "title": "Mira",
@@ -441,7 +648,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 36
+    "id": 53
   },
   {
     "title": "HeyDock",
@@ -453,7 +660,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 37
+    "id": 54
   },
   {
     "title": "Rex by Superlogical",
@@ -465,7 +672,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 38
+    "id": 55
   },
   {
     "title": "musicrank",
@@ -477,7 +684,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 39
+    "id": 56
   },
   {
     "title": "Human Required",
@@ -489,7 +696,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 40
+    "id": 57
   },
   {
     "title": "wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo",
@@ -502,7 +709,7 @@
       "Rust"
     ],
     "hot": true,
-    "id": 41
+    "id": 58
   },
   {
     "title": "openai/mcpfs - MCP Filesystem Tools",
@@ -515,7 +722,7 @@
       "Rust"
     ],
     "hot": true,
-    "id": 42
+    "id": 59
   },
   {
     "title": "okimesem1983/blender-ai-mcp-addon - AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent w",
@@ -526,212 +733,6 @@
     "tags": [
       "GitHub",
       "Code"
-    ],
-    "hot": true,
-    "id": 43
-  },
-  {
-    "title": "Owls in Towels",
-    "summary": "339 points | 36 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://owlsintowels.org/",
-    "date": "2026-12-04",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 44
-  },
-  {
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "summary": "987 points | 697 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "date": "2026-12-05",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 45
-  },
-  {
-    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-    "summary": "583 points | 291 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-    "date": "2026-12-05",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 46
-  },
-  {
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "summary": "356 points | 127 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://mistral.ai/products/vibe/",
-    "date": "2026-12-05",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 47
-  },
-  {
-    "title": "Your Attention Costs $100k",
-    "summary": "1098 points | 458 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://tornikeo.com/your-attention-costs-100k/",
-    "date": "2026-12-05",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 48
-  },
-  {
-    "title": "Automono",
-    "summary": "New product launch on Product Hunt: Automono",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/automono",
-    "date": "2026-11-18",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 49
-  },
-  {
-    "title": "Marsell",
-    "summary": "New product launch on Product Hunt: Marsell",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/marsell",
-    "date": "2026-10-27",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 50
-  },
-  {
-    "title": "CybeDefend Open Source",
-    "summary": "New product launch on Product Hunt: CybeDefend Open Source",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/cybedefend",
-    "date": "2026-11-09",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 51
-  },
-  {
-    "title": "Toat",
-    "summary": "New product launch on Product Hunt: Toat",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/toat",
-    "date": "2026-12-02",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 52
-  },
-  {
-    "title": "Backup Atlas",
-    "summary": "New product launch on Product Hunt: Backup Atlas",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/backup-atlas",
-    "date": "2026-11-30",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 53
-  },
-  {
-    "title": "DockDoor Pro",
-    "summary": "New product launch on Product Hunt: DockDoor Pro",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/dockdoor-pro",
-    "date": "2026-12-02",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 54
-  },
-  {
-    "title": "gamingwithhomie/larp - larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l",
-    "summary": "2731 stars | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-    "source": "GitHub Trending",
-    "url": "https://github.com/gamingwithhomie/larp",
-    "date": "2026-12-05",
-    "tags": [
-      "GitHub",
-      "HLSL"
-    ],
-    "hot": true,
-    "id": 55
-  },
-  {
-    "title": "paipiange/uncensored-nsfw-ai-zh - 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-    "summary": "1265 stars | HTML | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-    "source": "GitHub Trending",
-    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-    "date": "2026-12-01",
-    "tags": [
-      "GitHub",
-      "HTML"
-    ],
-    "hot": true,
-    "id": 56
-  },
-  {
-    "title": "My OpenAI Dot made a discovery without me asking",
-    "summary": "356 points | 147 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://echo.ls/dots-cwc/",
-    "date": "2026-12-05",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 57
-  },
-  {
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "summary": "825 points | 579 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://an.dywa.ng/ecc.html",
-    "date": "2026-12-04",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 58
-  },
-  {
-    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-    "summary": "458 points | 164 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://cleanyour.tv",
-    "date": "2026-12-04",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 59
-  },
-  {
-    "title": "Into which trinitarian heresy hath ye fallen?",
-    "summary": "419 points | 314 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://blesswrong.com",
-    "date": "2026-12-04",
-    "tags": [
-      "HN"
     ],
     "hot": true,
     "id": 60
