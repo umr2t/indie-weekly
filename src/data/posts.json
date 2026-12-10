@@ -1,22 +1,22 @@
 [
   {
-    "title": "Nano Banana 3",
-    "summary": "1019 points | 492 comments on Hacker News",
+    "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+    "summary": "68 points | 10 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "date": "2026-12-08",
+    "url": "https://maccus.fr/en/theta-danish-social-network/",
+    "date": "2026-12-10",
     "tags": [
       "HN"
     ],
-    "hot": true,
+    "hot": false,
     "id": 1
   },
   {
-    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "summary": "329 points | 120 comments on Hacker News",
+    "title": "Run iOS 27 as an App on Android",
+    "summary": "325 points | 120 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "date": "2026-12-08",
+    "url": "https://github.com/tiann/iDroid",
+    "date": "2026-12-10",
     "tags": [
       "HN"
     ],
@@ -24,11 +24,11 @@
     "id": 2
   },
   {
-    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "summary": "841 points | 560 comments on Hacker News",
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "summary": "1135 points | 439 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "date": "2026-12-08",
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "date": "2026-12-09",
     "tags": [
       "HN"
     ],
@@ -36,11 +36,11 @@
     "id": 3
   },
   {
-    "title": "Vega",
-    "summary": "389 points | 92 comments on Hacker News",
+    "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+    "summary": "465 points | 229 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.nianticspatial.com/blog/vega",
-    "date": "2026-12-08",
+    "url": "https://olo-desktop.com/",
+    "date": "2026-12-09",
     "tags": [
       "HN"
     ],
@@ -48,11 +48,11 @@
     "id": 4
   },
   {
-    "title": "State of AI, 2026",
-    "summary": "437 points | 148 comments on Hacker News",
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "summary": "561 points | 182 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://openrouter.ai/state-of-ai/2026",
-    "date": "2026-12-08",
+    "url": "https://weightspacelabs.ai/theta/",
+    "date": "2026-12-09",
     "tags": [
       "HN"
     ],
@@ -60,11 +60,11 @@
     "id": 5
   },
   {
-    "title": "Local LLM development is here?",
-    "summary": "346 points | 324 comments on Hacker News",
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "summary": "629 points | 301 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-    "date": "2026-12-08",
+    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "date": "2026-12-09",
     "tags": [
       "HN"
     ],
@@ -72,23 +72,23 @@
     "id": 6
   },
   {
-    "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
-    "summary": "58 points | 10 comments on Hacker News",
+    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "summary": "356 points | 251 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
-    "date": "2026-12-06",
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "date": "2026-12-10",
     "tags": [
       "HN"
     ],
-    "hot": false,
+    "hot": true,
     "id": 7
   },
   {
-    "title": "The EU is sneaking Chat Control through the backdoor",
-    "summary": "823 points | 307 comments on Hacker News",
+    "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+    "summary": "1023 points | 556 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-    "date": "2026-12-08",
+    "url": "https://twitter.com/i/trending/2130681329087906197",
+    "date": "2026-12-09",
     "tags": [
       "HN"
     ],
@@ -96,10 +96,10 @@
     "id": 8
   },
   {
-    "title": "GrowDesk",
-    "summary": "New product launch on Product Hunt: GrowDesk",
+    "title": "Ownfeed 2.0",
+    "summary": "New product launch on Product Hunt: Ownfeed 2.0",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/growdesk",
+    "url": "https://www.producthunt.com/products/ownfeed",
     "date": "2026-12-07",
     "tags": [
       "Product Launch"
@@ -108,11 +108,11 @@
     "id": 9
   },
   {
-    "title": "Haiva Companion",
-    "summary": "New product launch on Product Hunt: Haiva Companion",
+    "title": "Nawtara",
+    "summary": "New product launch on Product Hunt: Nawtara",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/haiva",
-    "date": "2026-12-03",
+    "url": "https://www.producthunt.com/products/nawtara",
+    "date": "2026-12-01",
     "tags": [
       "Product Launch"
     ],
@@ -120,11 +120,11 @@
     "id": 10
   },
   {
-    "title": "Mistral Crashtral",
-    "summary": "New product launch on Product Hunt: Mistral Crashtral",
+    "title": "Gemini Minis",
+    "summary": "New product launch on Product Hunt: Gemini Minis",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/mistral-7b",
-    "date": "2026-12-03",
+    "url": "https://www.producthunt.com/products/g-suite-2",
+    "date": "2026-12-09",
     "tags": [
       "Product Launch"
     ],
@@ -132,11 +132,11 @@
     "id": 11
   },
   {
-    "title": "Kindle Author Notes",
-    "summary": "New product launch on Product Hunt: Kindle Author Notes",
+    "title": "Bond",
+    "summary": "New product launch on Product Hunt: Bond",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/kindle-2026",
-    "date": "2026-12-08",
+    "url": "https://www.producthunt.com/products/bond-12",
+    "date": "2026-12-09",
     "tags": [
       "Product Launch"
     ],
@@ -144,11 +144,11 @@
     "id": 12
   },
   {
-    "title": "Mina 2.0",
-    "summary": "New product launch on Product Hunt: Mina 2.0",
+    "title": "AI Search Console by Writesonic",
+    "summary": "New product launch on Product Hunt: AI Search Console by Writesonic",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/mina-meeting-assistant",
-    "date": "2026-12-04",
+    "url": "https://www.producthunt.com/products/writesonic-2",
+    "date": "2026-12-10",
     "tags": [
       "Product Launch"
     ],
@@ -156,11 +156,11 @@
     "id": 13
   },
   {
-    "title": "Doan",
-    "summary": "New product launch on Product Hunt: Doan",
+    "title": "Dotmail by OpenAI",
+    "summary": "New product launch on Product Hunt: Dotmail by OpenAI",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/doan",
-    "date": "2026-12-08",
+    "url": "https://www.producthunt.com/products/openai",
+    "date": "2026-12-09",
     "tags": [
       "Product Launch"
     ],
@@ -169,7 +169,7 @@
   },
   {
     "title": "larpcity/larp - larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l",
-    "summary": "12787 stars | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "summary": "15043 stars | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
     "source": "GitHub Trending",
     "url": "https://github.com/larpcity/larp",
     "date": "2026-12-05",
@@ -182,7 +182,7 @@
   },
   {
     "title": "HKUDS/Game-Anything - Game-Anything: Play Games. Learn Anything",
-    "summary": "3780 stars | JavaScript | Game-Anything: Play Games. Learn Anything",
+    "summary": "5544 stars | JavaScript | Game-Anything: Play Games. Learn Anything",
     "source": "GitHub Trending",
     "url": "https://github.com/HKUDS/Game-Anything",
     "date": "2026-12-06",
@@ -194,34 +194,8 @@
     "id": 16
   },
   {
-    "title": "MiniMax-AI/MFlashKV - No description",
-    "summary": "2485 stars | C++ | ",
-    "source": "GitHub Trending",
-    "url": "https://github.com/MiniMax-AI/MFlashKV",
-    "date": "2026-12-05",
-    "tags": [
-      "GitHub",
-      "C++"
-    ],
-    "hot": true,
-    "id": 17
-  },
-  {
-    "title": "xikhar/pixelcore - An Agent Skill for making pixel art games and animations",
-    "summary": "2089 stars | JavaScript | An Agent Skill for making pixel art games and animations",
-    "source": "GitHub Trending",
-    "url": "https://github.com/xikhar/pixelcore",
-    "date": "2026-12-04",
-    "tags": [
-      "GitHub",
-      "JavaScript"
-    ],
-    "hot": true,
-    "id": 18
-  },
-  {
     "title": "RitOnchain/awesome-claude-trading - Curated list of awesome Claude trading resources.",
-    "summary": "1846 stars | Python | Curated list of awesome Claude trading resources.",
+    "summary": "4080 stars | Python | Curated list of awesome Claude trading resources.",
     "source": "GitHub Trending",
     "url": "https://github.com/RitOnchain/awesome-claude-trading",
     "date": "2026-12-08",
@@ -230,20 +204,33 @@
       "Python"
     ],
     "hot": true,
-    "id": 19
+    "id": 17
   },
   {
-    "title": "sai2fast/zword - The reverse engineering engine built for AI agents. Decompile whole binaries in ",
-    "summary": "1544 stars | Rust | The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "title": "MiniMax-AI/MFlashKV - No description",
+    "summary": "2782 stars | C++ | ",
     "source": "GitHub Trending",
-    "url": "https://github.com/sai2fast/zword",
-    "date": "2026-12-07",
+    "url": "https://github.com/MiniMax-AI/MFlashKV",
+    "date": "2026-12-05",
     "tags": [
       "GitHub",
-      "Rust"
+      "C++"
     ],
     "hot": true,
-    "id": 20
+    "id": 18
+  },
+  {
+    "title": "Covex-Code/covex-neuron - No description",
+    "summary": "2602 stars | Python | ",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Covex-Code/covex-neuron",
+    "date": "2026-12-05",
+    "tags": [
+      "GitHub",
+      "Python"
+    ],
+    "hot": true,
+    "id": 19
   },
   {
     "title": "#283 – Making $8k/mo Targeting $100M/yr with Lukas and Liz Hermann of StageTimer.io",
@@ -256,7 +243,7 @@
       "Indie Dev"
     ],
     "hot": false,
-    "id": 21
+    "id": 20
   },
   {
     "title": "#282 – Media vs Tech, Twitter Monsters, and Making Millions From Content with Steph Smith of a16z",
@@ -269,7 +256,7 @@
       "Indie Dev"
     ],
     "hot": false,
-    "id": 22
+    "id": 21
   },
   {
     "title": "#281 – Seth Godin on Indie Hacking, Doing Hard Things, and Finding Significance in a Changing World",
@@ -282,7 +269,7 @@
       "Indie Dev"
     ],
     "hot": false,
-    "id": 23
+    "id": 22
   },
   {
     "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
@@ -295,7 +282,7 @@
       "Career"
     ],
     "hot": false,
-    "id": 24
+    "id": 23
   },
   {
     "title": "The Pulse: What can we learn from the Railway hack?",
@@ -308,7 +295,7 @@
       "Career"
     ],
     "hot": false,
-    "id": 25
+    "id": 24
   },
   {
     "title": "The Pulse: Details of incident.io’s AI spend",
@@ -321,7 +308,201 @@
       "Career"
     ],
     "hot": false,
+    "id": 25
+  },
+  {
+    "title": "Nano Banana 3",
+    "summary": "1019 points | 492 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "date": "2026-12-08",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
     "id": 26
+  },
+  {
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "summary": "329 points | 120 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "date": "2026-12-08",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 27
+  },
+  {
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "summary": "841 points | 560 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "date": "2026-12-08",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 28
+  },
+  {
+    "title": "Vega",
+    "summary": "389 points | 92 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.nianticspatial.com/blog/vega",
+    "date": "2026-12-08",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 29
+  },
+  {
+    "title": "State of AI, 2026",
+    "summary": "437 points | 148 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "date": "2026-12-08",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 30
+  },
+  {
+    "title": "Local LLM development is here?",
+    "summary": "346 points | 324 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "date": "2026-12-08",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 31
+  },
+  {
+    "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
+    "summary": "58 points | 10 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
+    "date": "2026-12-06",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 32
+  },
+  {
+    "title": "The EU is sneaking Chat Control through the backdoor",
+    "summary": "823 points | 307 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+    "date": "2026-12-08",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 33
+  },
+  {
+    "title": "GrowDesk",
+    "summary": "New product launch on Product Hunt: GrowDesk",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/growdesk",
+    "date": "2026-12-07",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 34
+  },
+  {
+    "title": "Haiva Companion",
+    "summary": "New product launch on Product Hunt: Haiva Companion",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/haiva",
+    "date": "2026-12-03",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 35
+  },
+  {
+    "title": "Mistral Crashtral",
+    "summary": "New product launch on Product Hunt: Mistral Crashtral",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/mistral-7b",
+    "date": "2026-12-03",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 36
+  },
+  {
+    "title": "Kindle Author Notes",
+    "summary": "New product launch on Product Hunt: Kindle Author Notes",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/kindle-2026",
+    "date": "2026-12-08",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 37
+  },
+  {
+    "title": "Mina 2.0",
+    "summary": "New product launch on Product Hunt: Mina 2.0",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/mina-meeting-assistant",
+    "date": "2026-12-04",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 38
+  },
+  {
+    "title": "Doan",
+    "summary": "New product launch on Product Hunt: Doan",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/doan",
+    "date": "2026-12-08",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 39
+  },
+  {
+    "title": "xikhar/pixelcore - An Agent Skill for making pixel art games and animations",
+    "summary": "2089 stars | JavaScript | An Agent Skill for making pixel art games and animations",
+    "source": "GitHub Trending",
+    "url": "https://github.com/xikhar/pixelcore",
+    "date": "2026-12-04",
+    "tags": [
+      "GitHub",
+      "JavaScript"
+    ],
+    "hot": true,
+    "id": 40
+  },
+  {
+    "title": "sai2fast/zword - The reverse engineering engine built for AI agents. Decompile whole binaries in ",
+    "summary": "1544 stars | Rust | The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/sai2fast/zword",
+    "date": "2026-12-07",
+    "tags": [
+      "GitHub",
+      "Rust"
+    ],
+    "hot": true,
+    "id": 41
   },
   {
     "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
@@ -333,7 +514,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 27
+    "id": 42
   },
   {
     "title": "They are vibecoding in the field",
@@ -345,7 +526,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 28
+    "id": 43
   },
   {
     "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
@@ -357,7 +538,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 29
+    "id": 44
   },
   {
     "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
@@ -369,7 +550,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 30
+    "id": 45
   },
   {
     "title": "Small acts of kindness matter more than you think (2023)",
@@ -381,7 +562,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 31
+    "id": 46
   },
   {
     "title": "Critical Vulnerability Chain in TeamViewer Clients",
@@ -393,7 +574,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 32
+    "id": 47
   },
   {
     "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
@@ -405,7 +586,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 33
+    "id": 48
   },
   {
     "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
@@ -417,7 +598,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 34
+    "id": 49
   },
   {
     "title": "Postatron",
@@ -429,7 +610,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 35
+    "id": 50
   },
   {
     "title": "ResolveX",
@@ -441,7 +622,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 36
+    "id": 51
   },
   {
     "title": "Exaflop by Luminal",
@@ -453,7 +634,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 37
+    "id": 52
   },
   {
     "title": "OpenBorg",
@@ -465,7 +646,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 38
+    "id": 53
   },
   {
     "title": "ArchLang",
@@ -477,7 +658,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 39
+    "id": 54
   },
   {
     "title": "Pen Buddy",
@@ -489,7 +670,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 40
+    "id": 55
   },
   {
     "title": "wrong-nebula/sculta - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo",
@@ -502,7 +683,7 @@
       "Rust"
     ],
     "hot": true,
-    "id": 41
+    "id": 56
   },
   {
     "title": "mxhm11cr/WSM - Run macOS applications on your Windows desktop, with a background runtime and in",
@@ -515,7 +696,7 @@
       "C++"
     ],
     "hot": true,
-    "id": 42
+    "id": 57
   },
   {
     "title": "luka0x12/Lyra - A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us",
@@ -528,7 +709,7 @@
       "Python"
     ],
     "hot": true,
-    "id": 43
+    "id": 58
   },
   {
     "title": "Making open-source models reliable research assistants for mathematicians",
@@ -540,7 +721,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 44
+    "id": 59
   },
   {
     "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
@@ -552,189 +733,6 @@
       "HN"
     ],
     "hot": false,
-    "id": 45
-  },
-  {
-    "title": "Cracking the cryptogram in a Zürich law firm's window",
-    "summary": "465 points | 76 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-    "date": "2026-12-06",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 46
-  },
-  {
-    "title": "I randomly started caring about coconut water",
-    "summary": "385 points | 263 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-    "date": "2026-12-01",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 47
-  },
-  {
-    "title": "LLM UI smells and how to avoid them",
-    "summary": "856 points | 293 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-    "date": "2026-12-06",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 48
-  },
-  {
-    "title": "Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired",
-    "summary": "40 points | 7 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
-    "date": "2026-12-07",
-    "tags": [
-      "HN"
-    ],
-    "hot": false,
-    "id": 49
-  },
-  {
-    "title": "Show HN: German Enigma Machine Walkthrough",
-    "summary": "100 points | 9 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://raemond.com/enigma/",
-    "date": "2026-12-06",
-    "tags": [
-      "HN"
-    ],
-    "hot": false,
-    "id": 50
-  },
-  {
-    "title": "The Arraylist That Never Moves",
-    "summary": "18 points | 3 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html",
-    "date": "2026-12-04",
-    "tags": [
-      "HN"
-    ],
-    "hot": false,
-    "id": 51
-  },
-  {
-    "title": "Ultramock",
-    "summary": "New product launch on Product Hunt: Ultramock",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/ultramock",
-    "date": "2026-11-17",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 52
-  },
-  {
-    "title": "Mira",
-    "summary": "New product launch on Product Hunt: Mira",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/mirasim",
-    "date": "2026-11-18",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 53
-  },
-  {
-    "title": "HeyDock",
-    "summary": "New product launch on Product Hunt: HeyDock",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/heydock",
-    "date": "2026-11-29",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 54
-  },
-  {
-    "title": "Rex by Superlogical",
-    "summary": "New product launch on Product Hunt: Rex by Superlogical",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/superlogical",
-    "date": "2026-12-04",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 55
-  },
-  {
-    "title": "musicrank",
-    "summary": "New product launch on Product Hunt: musicrank",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/musicrank",
-    "date": "2026-11-23",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 56
-  },
-  {
-    "title": "Human Required",
-    "summary": "New product launch on Product Hunt: Human Required",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/human-required",
-    "date": "2026-11-24",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 57
-  },
-  {
-    "title": "wrong-nebula/forma - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo",
-    "summary": "11533 stars | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "source": "GitHub Trending",
-    "url": "https://github.com/wrong-nebula/forma",
-    "date": "2026-12-02",
-    "tags": [
-      "GitHub",
-      "Rust"
-    ],
-    "hot": true,
-    "id": 58
-  },
-  {
-    "title": "openai/mcpfs - MCP Filesystem Tools",
-    "summary": "2636 stars | Rust | MCP Filesystem Tools",
-    "source": "GitHub Trending",
-    "url": "https://github.com/openai/mcpfs",
-    "date": "2026-12-01",
-    "tags": [
-      "GitHub",
-      "Rust"
-    ],
-    "hot": true,
-    "id": 59
-  },
-  {
-    "title": "okimesem1983/blender-ai-mcp-addon - AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent w",
-    "summary": "1579 stars | Unknown | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for",
-    "source": "GitHub Trending",
-    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "date": "2026-12-04",
-    "tags": [
-      "GitHub",
-      "Code"
-    ],
-    "hot": true,
     "id": 60
   }
 ]
