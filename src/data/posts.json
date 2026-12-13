@@ -1,10 +1,10 @@
 [
   {
-    "title": "GPT-6.3 Astra",
-    "summary": "1519 points | 834 comments on Hacker News",
+    "title": "I found re-used images in Alzheimer's papers",
+    "summary": "537 points | 242 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-    "date": "2026-12-11",
+    "url": "https://science.caseyhandmer.com/alzheimers/",
+    "date": "2026-12-12",
     "tags": [
       "HN"
     ],
@@ -12,22 +12,22 @@
     "id": 1
   },
   {
-    "title": "Show HN: Building a Peer to Peer \"Internet\"",
-    "summary": "25 points | 11 comments on Hacker News",
+    "title": "The extended Riemann hypothesis",
+    "summary": "375 points | 195 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://github.com/plainprince/pwb",
+    "url": "https://math.mit.edu/~drew/erh/",
     "date": "2026-12-12",
     "tags": [
       "HN"
     ],
-    "hot": false,
+    "hot": true,
     "id": 2
   },
   {
-    "title": "How Diplomats See the World",
-    "summary": "323 points | 71 comments on Hacker News",
+    "title": "The abc conjecture [pdf]",
+    "summary": "560 points | 524 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
     "date": "2026-12-12",
     "tags": [
       "HN"
@@ -36,11 +36,11 @@
     "id": 3
   },
   {
-    "title": "Cosmopolitan v5.0",
-    "summary": "326 points | 77 comments on Hacker News",
+    "title": "Cat Petting Simulator",
+    "summary": "313 points | 100 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-    "date": "2026-12-11",
+    "url": "https://pet-the-cat.pages.dev/",
+    "date": "2026-12-12",
     "tags": [
       "HN"
     ],
@@ -48,11 +48,11 @@
     "id": 4
   },
   {
-    "title": "Show HN: I built a retro game console for my kids",
-    "summary": "290 points | 67 comments on Hacker News",
+    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+    "summary": "344 points | 71 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-    "date": "2026-12-10",
+    "url": "https://github.com/McFredward/TableTop-Beamer",
+    "date": "2026-12-12",
     "tags": [
       "HN"
     ],
@@ -60,11 +60,11 @@
     "id": 5
   },
   {
-    "title": "Portable Markdown – A PDF Alternative",
-    "summary": "449 points | 202 comments on Hacker News",
+    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+    "summary": "345 points | 102 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://portablemarkdown.com",
-    "date": "2026-12-11",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+    "date": "2026-12-12",
     "tags": [
       "HN"
     ],
@@ -72,11 +72,11 @@
     "id": 6
   },
   {
-    "title": "Detecting unreported random number generation in scientific papers",
-    "summary": "365 points | 91 comments on Hacker News",
+    "title": "How Diplomats See the World",
+    "summary": "757 points | 183 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-    "date": "2026-12-11",
+    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "date": "2026-12-12",
     "tags": [
       "HN"
     ],
@@ -84,11 +84,11 @@
     "id": 7
   },
   {
-    "title": "Jank is being renamed to ClojureNative",
-    "summary": "394 points | 76 comments on Hacker News",
+    "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+    "summary": "225 points | 55 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-    "date": "2026-12-11",
+    "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+    "date": "2026-12-12",
     "tags": [
       "HN"
     ],
@@ -96,11 +96,11 @@
     "id": 8
   },
   {
-    "title": "ScreenFit",
-    "summary": "New product launch on Product Hunt: ScreenFit",
+    "title": "kotodayori",
+    "summary": "New product launch on Product Hunt: kotodayori",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/screenfit",
-    "date": "2026-11-17",
+    "url": "https://www.producthunt.com/products/kotodayori",
+    "date": "2026-11-16",
     "tags": [
       "Product Launch"
     ],
@@ -108,11 +108,11 @@
     "id": 9
   },
   {
-    "title": "GPT-6.3 Astra",
-    "summary": "New product launch on Product Hunt: GPT-6.3 Astra",
+    "title": "yPrompt",
+    "summary": "New product launch on Product Hunt: yPrompt",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/openai",
-    "date": "2026-12-11",
+    "url": "https://www.producthunt.com/products/yprompt",
+    "date": "2026-12-07",
     "tags": [
       "Product Launch"
     ],
@@ -120,11 +120,11 @@
     "id": 10
   },
   {
-    "title": "Plooi",
-    "summary": "New product launch on Product Hunt: Plooi",
+    "title": "Matter Mail",
+    "summary": "New product launch on Product Hunt: Matter Mail",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/plooi",
-    "date": "2026-12-02",
+    "url": "https://www.producthunt.com/products/matter-mail",
+    "date": "2026-12-07",
     "tags": [
       "Product Launch"
     ],
@@ -132,11 +132,11 @@
     "id": 11
   },
   {
-    "title": "Tickabee",
-    "summary": "New product launch on Product Hunt: Tickabee",
+    "title": "ScrubiMail",
+    "summary": "New product launch on Product Hunt: ScrubiMail",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/tickabee",
-    "date": "2026-11-10",
+    "url": "https://www.producthunt.com/products/scrubimail",
+    "date": "2026-12-07",
     "tags": [
       "Product Launch"
     ],
@@ -144,11 +144,11 @@
     "id": 12
   },
   {
-    "title": "Echoes",
-    "summary": "New product launch on Product Hunt: Echoes",
+    "title": "LocalBrief",
+    "summary": "New product launch on Product Hunt: LocalBrief",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/echoes-4",
-    "date": "2026-12-07",
+    "url": "https://www.producthunt.com/products/localbrief",
+    "date": "2026-12-08",
     "tags": [
       "Product Launch"
     ],
@@ -156,11 +156,11 @@
     "id": 13
   },
   {
-    "title": "ScreenRide for Tesla",
-    "summary": "New product launch on Product Hunt: ScreenRide for Tesla",
+    "title": "Sitepeel",
+    "summary": "New product launch on Product Hunt: Sitepeel",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/screenride-for-tesla",
-    "date": "2026-12-08",
+    "url": "https://www.producthunt.com/products/sitepeel",
+    "date": "2026-09-26",
     "tags": [
       "Product Launch"
     ],
@@ -169,7 +169,7 @@
   },
   {
     "title": "tiann/iDroid - Open an app. You're in iOS.",
-    "summary": "9238 stars | C++ | Open an app. You're in iOS.",
+    "summary": "10773 stars | C++ | Open an app. You're in iOS.",
     "source": "GitHub Trending",
     "url": "https://github.com/tiann/iDroid",
     "date": "2026-12-09",
@@ -181,21 +181,8 @@
     "id": 15
   },
   {
-    "title": "HKUDS/Game-Anything - Game-Anything: Play Games. Learn Anything",
-    "summary": "6373 stars | JavaScript | Game-Anything: Play Games. Learn Anything",
-    "source": "GitHub Trending",
-    "url": "https://github.com/HKUDS/Game-Anything",
-    "date": "2026-12-06",
-    "tags": [
-      "GitHub",
-      "JavaScript"
-    ],
-    "hot": true,
-    "id": 16
-  },
-  {
     "title": "51bodila/all-uncensored-ai - Your own uncensored AI on your computer or phone. One command checks your device",
-    "summary": "5467 stars | Python | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "summary": "6001 stars | Python | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
     "source": "GitHub Trending",
     "url": "https://github.com/51bodila/all-uncensored-ai",
     "date": "2026-12-10",
@@ -204,24 +191,11 @@
       "Python"
     ],
     "hot": true,
-    "id": 17
-  },
-  {
-    "title": "skuza-oss/vodka - VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and deskt",
-    "summary": "4509 stars | HLSL | VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-    "source": "GitHub Trending",
-    "url": "https://github.com/skuza-oss/vodka",
-    "date": "2026-12-06",
-    "tags": [
-      "GitHub",
-      "HLSL"
-    ],
-    "hot": true,
-    "id": 18
+    "id": 16
   },
   {
     "title": "RitOnchain/awesome-claude-trading - Curated list of awesome Claude trading resources.",
-    "summary": "4396 stars | Python | Curated list of awesome Claude trading resources.",
+    "summary": "4484 stars | Python | Curated list of awesome Claude trading resources.",
     "source": "GitHub Trending",
     "url": "https://github.com/RitOnchain/awesome-claude-trading",
     "date": "2026-12-08",
@@ -230,17 +204,43 @@
       "Python"
     ],
     "hot": true,
-    "id": 19
+    "id": 17
   },
   {
     "title": "51bodila/quant-trading-math - The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python fu",
-    "summary": "3587 stars | Python | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "summary": "3696 stars | Python | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
     "source": "GitHub Trending",
     "url": "https://github.com/51bodila/quant-trading-math",
     "date": "2026-12-09",
     "tags": [
       "GitHub",
       "Python"
+    ],
+    "hot": true,
+    "id": 18
+  },
+  {
+    "title": "Misakago/langcore-live2d-studio - Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3,",
+    "summary": "3014 stars | TypeScript | Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "date": "2026-12-09",
+    "tags": [
+      "GitHub",
+      "TypeScript"
+    ],
+    "hot": true,
+    "id": 19
+  },
+  {
+    "title": "QwenLM/Qwen-SVG - No description",
+    "summary": "3011 stars | Unknown | ",
+    "source": "GitHub Trending",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "date": "2026-12-08",
+    "tags": [
+      "GitHub",
+      "Code"
     ],
     "hot": true,
     "id": 20
@@ -324,6 +324,188 @@
     "id": 26
   },
   {
+    "title": "GPT-6.3 Astra",
+    "summary": "1519 points | 834 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "date": "2026-12-11",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 27
+  },
+  {
+    "title": "Show HN: Building a Peer to Peer \"Internet\"",
+    "summary": "25 points | 11 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://github.com/plainprince/pwb",
+    "date": "2026-12-12",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 28
+  },
+  {
+    "title": "Cosmopolitan v5.0",
+    "summary": "326 points | 77 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "date": "2026-12-11",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 29
+  },
+  {
+    "title": "Show HN: I built a retro game console for my kids",
+    "summary": "290 points | 67 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "date": "2026-12-10",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 30
+  },
+  {
+    "title": "Portable Markdown – A PDF Alternative",
+    "summary": "449 points | 202 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://portablemarkdown.com",
+    "date": "2026-12-11",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 31
+  },
+  {
+    "title": "Detecting unreported random number generation in scientific papers",
+    "summary": "365 points | 91 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "date": "2026-12-11",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 32
+  },
+  {
+    "title": "Jank is being renamed to ClojureNative",
+    "summary": "394 points | 76 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "date": "2026-12-11",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 33
+  },
+  {
+    "title": "ScreenFit",
+    "summary": "New product launch on Product Hunt: ScreenFit",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/screenfit",
+    "date": "2026-11-17",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 34
+  },
+  {
+    "title": "GPT-6.3 Astra",
+    "summary": "New product launch on Product Hunt: GPT-6.3 Astra",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/openai",
+    "date": "2026-12-11",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 35
+  },
+  {
+    "title": "Plooi",
+    "summary": "New product launch on Product Hunt: Plooi",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/plooi",
+    "date": "2026-12-02",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 36
+  },
+  {
+    "title": "Tickabee",
+    "summary": "New product launch on Product Hunt: Tickabee",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/tickabee",
+    "date": "2026-11-10",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 37
+  },
+  {
+    "title": "Echoes",
+    "summary": "New product launch on Product Hunt: Echoes",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/echoes-4",
+    "date": "2026-12-07",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 38
+  },
+  {
+    "title": "ScreenRide for Tesla",
+    "summary": "New product launch on Product Hunt: ScreenRide for Tesla",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/screenride-for-tesla",
+    "date": "2026-12-08",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 39
+  },
+  {
+    "title": "HKUDS/Game-Anything - Game-Anything: Play Games. Learn Anything",
+    "summary": "6373 stars | JavaScript | Game-Anything: Play Games. Learn Anything",
+    "source": "GitHub Trending",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "date": "2026-12-06",
+    "tags": [
+      "GitHub",
+      "JavaScript"
+    ],
+    "hot": true,
+    "id": 40
+  },
+  {
+    "title": "skuza-oss/vodka - VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and deskt",
+    "summary": "4509 stars | HLSL | VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "source": "GitHub Trending",
+    "url": "https://github.com/skuza-oss/vodka",
+    "date": "2026-12-06",
+    "tags": [
+      "GitHub",
+      "HLSL"
+    ],
+    "hot": true,
+    "id": 41
+  },
+  {
     "title": "Is your son an open source AI hacker?",
     "summary": "590 points | 119 comments on Hacker News",
     "source": "Hacker News",
@@ -333,7 +515,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 27
+    "id": 42
   },
   {
     "title": "GitLab pushes a prompt injection to every instance",
@@ -345,7 +527,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 28
+    "id": 43
   },
   {
     "title": "Evangelion UI",
@@ -357,7 +539,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 29
+    "id": 44
   },
   {
     "title": "Bring back netbooks please",
@@ -369,7 +551,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 30
+    "id": 45
   },
   {
     "title": "Attention really is all you need",
@@ -381,7 +563,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 31
+    "id": 46
   },
   {
     "title": "Gemini Transcribe 1",
@@ -393,7 +575,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 32
+    "id": 47
   },
   {
     "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
@@ -405,7 +587,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 33
+    "id": 48
   },
   {
     "title": "Grafana introduces open-weight models for Observability",
@@ -417,7 +599,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 34
+    "id": 49
   },
   {
     "title": "SKYWALL",
@@ -429,7 +611,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 35
+    "id": 50
   },
   {
     "title": "Nico",
@@ -441,7 +623,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 36
+    "id": 51
   },
   {
     "title": "Koyal TTS by Plivo",
@@ -453,7 +635,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 37
+    "id": 52
   },
   {
     "title": "Superintendent",
@@ -465,7 +647,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 38
+    "id": 53
   },
   {
     "title": "Claude Duet",
@@ -477,7 +659,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 39
+    "id": 54
   },
   {
     "title": "Solar Mini 4.5 by Upstage",
@@ -489,7 +671,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 40
+    "id": 55
   },
   {
     "title": "larpcity/larp - LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
@@ -502,7 +684,7 @@
       "HLSL"
     ],
     "hot": true,
-    "id": 41
+    "id": 56
   },
   {
     "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
@@ -514,7 +696,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 42
+    "id": 57
   },
   {
     "title": "The internet needs new locks. Don't let NSA pick them",
@@ -526,7 +708,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 43
+    "id": 58
   },
   {
     "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
@@ -538,7 +720,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 44
+    "id": 59
   },
   {
     "title": "Theta – A foundation model trained on neural network weights directly",
@@ -546,189 +728,6 @@
     "source": "Hacker News",
     "url": "https://weightspacelabs.ai/theta/",
     "date": "2026-12-09",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 45
-  },
-  {
-    "title": "After Oakland installed classroom air purifiers, kids missed less school",
-    "summary": "629 points | 301 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-    "date": "2026-12-09",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 46
-  },
-  {
-    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-    "summary": "356 points | 251 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-    "date": "2026-12-10",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 47
-  },
-  {
-    "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-    "summary": "1023 points | 556 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://twitter.com/i/trending/2130681329087906197",
-    "date": "2026-12-09",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 48
-  },
-  {
-    "title": "Ownfeed 2.0",
-    "summary": "New product launch on Product Hunt: Ownfeed 2.0",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/ownfeed",
-    "date": "2026-12-07",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 49
-  },
-  {
-    "title": "Nawtara",
-    "summary": "New product launch on Product Hunt: Nawtara",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/nawtara",
-    "date": "2026-12-01",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 50
-  },
-  {
-    "title": "Gemini Minis",
-    "summary": "New product launch on Product Hunt: Gemini Minis",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/g-suite-2",
-    "date": "2026-12-09",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 51
-  },
-  {
-    "title": "Bond",
-    "summary": "New product launch on Product Hunt: Bond",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/bond-12",
-    "date": "2026-12-09",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 52
-  },
-  {
-    "title": "AI Search Console by Writesonic",
-    "summary": "New product launch on Product Hunt: AI Search Console by Writesonic",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/writesonic-2",
-    "date": "2026-12-10",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 53
-  },
-  {
-    "title": "MiniMax-AI/MFlashKV - No description",
-    "summary": "2782 stars | C++ | ",
-    "source": "GitHub Trending",
-    "url": "https://github.com/MiniMax-AI/MFlashKV",
-    "date": "2026-12-05",
-    "tags": [
-      "GitHub",
-      "C++"
-    ],
-    "hot": true,
-    "id": 54
-  },
-  {
-    "title": "Covex-Code/covex-neuron - No description",
-    "summary": "2602 stars | Python | ",
-    "source": "GitHub Trending",
-    "url": "https://github.com/Covex-Code/covex-neuron",
-    "date": "2026-12-05",
-    "tags": [
-      "GitHub",
-      "Python"
-    ],
-    "hot": true,
-    "id": 55
-  },
-  {
-    "title": "The Pulse: Details of incident.io’s AI spend",
-    "summary": "The resiliency startup has slashed the amount it spends on AI; down from $4,500 per dev, per month, in August, to $1,600 now.",
-    "source": "Pragmatic Engineer",
-    "url": "https://blog.pragmaticengineer.com/the-pulse-details-of-incident-ios-ai-spend/",
-    "date": "2026-11-12",
-    "tags": [
-      "Tech",
-      "Career"
-    ],
-    "hot": false,
-    "id": 56
-  },
-  {
-    "title": "Nano Banana 3",
-    "summary": "1019 points | 492 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "date": "2026-12-08",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 57
-  },
-  {
-    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "summary": "329 points | 120 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "date": "2026-12-08",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 58
-  },
-  {
-    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "summary": "841 points | 560 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "date": "2026-12-08",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 59
-  },
-  {
-    "title": "Vega",
-    "summary": "389 points | 92 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://www.nianticspatial.com/blog/vega",
-    "date": "2026-12-08",
     "tags": [
       "HN"
     ],
