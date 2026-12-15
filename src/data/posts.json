@@ -1,10 +1,10 @@
 [
   {
-    "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-    "summary": "467 points | 114 comments on Hacker News",
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "summary": "447 points | 153 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://vurt.org/articles/leaving-canonical/",
-    "date": "2026-12-13",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "date": "2026-12-15",
     "tags": [
       "HN"
     ],
@@ -12,11 +12,11 @@
     "id": 1
   },
   {
-    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-    "summary": "579 points | 265 comments on Hacker News",
+    "title": "Principles of Loop Engineering",
+    "summary": "374 points | 244 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://gravitylinux.org/blog/m4-release/",
-    "date": "2026-12-13",
+    "url": "https://jonathannen.com/principles-of-loop-engineering/",
+    "date": "2026-12-15",
     "tags": [
       "HN"
     ],
@@ -24,11 +24,11 @@
     "id": 2
   },
   {
-    "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
-    "summary": "107 points | 58 comments on Hacker News",
+    "title": "Perplexity: The Browser in the Agent API",
+    "summary": "53 points | 25 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://lasergrid.app/?from=rd-hn2",
-    "date": "2026-12-11",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "date": "2026-12-15",
     "tags": [
       "HN"
     ],
@@ -36,11 +36,11 @@
     "id": 3
   },
   {
-    "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-    "summary": "372 points | 164 comments on Hacker News",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "summary": "832 points | 395 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-    "date": "2026-12-10",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "date": "2026-12-15",
     "tags": [
       "HN"
     ],
@@ -48,11 +48,11 @@
     "id": 4
   },
   {
-    "title": "First steps on a new server",
-    "summary": "555 points | 257 comments on Hacker News",
+    "title": "Skydive",
+    "summary": "1614 points | 1381 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-    "date": "2026-12-13",
+    "url": "https://openai.com/index/meet-skydive/",
+    "date": "2026-12-14",
     "tags": [
       "HN"
     ],
@@ -60,23 +60,23 @@
     "id": 5
   },
   {
-    "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-    "summary": "376 points | 151 comments on Hacker News",
+    "title": "Show HN: QR Torture Lab – 112 simulated QR code stress tests",
+    "summary": "11 points | 2 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-    "date": "2026-12-13",
+    "url": "https://threedollarqrcode.com/qr-print-lab/",
+    "date": "2026-12-12",
     "tags": [
       "HN"
     ],
-    "hot": true,
+    "hot": false,
     "id": 6
   },
   {
-    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-    "summary": "624 points | 201 comments on Hacker News",
+    "title": "Technical Review at Oxide",
+    "summary": "479 points | 159 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-    "date": "2026-12-12",
+    "url": "https://rfd.shared.oxide.computer/rfd/0801",
+    "date": "2026-12-14",
     "tags": [
       "HN"
     ],
@@ -84,11 +84,11 @@
     "id": 7
   },
   {
-    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-    "summary": "304 points | 42 comments on Hacker News",
+    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+    "summary": "438 points | 141 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-    "date": "2026-12-13",
+    "url": "https://github.com/ds-kimi/keytremor",
+    "date": "2026-12-14",
     "tags": [
       "HN"
     ],
@@ -96,11 +96,11 @@
     "id": 8
   },
   {
-    "title": "Sunzu",
-    "summary": "New product launch on Product Hunt: Sunzu",
+    "title": "Interarchy",
+    "summary": "New product launch on Product Hunt: Interarchy",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/sunzu",
-    "date": "2026-12-01",
+    "url": "https://www.producthunt.com/products/interarchy",
+    "date": "2026-12-14",
     "tags": [
       "Product Launch"
     ],
@@ -108,11 +108,11 @@
     "id": 9
   },
   {
-    "title": "Voyager",
-    "summary": "New product launch on Product Hunt: Voyager",
+    "title": "Nuv1",
+    "summary": "New product launch on Product Hunt: Nuv1",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/voyager-8",
-    "date": "2026-12-11",
+    "url": "https://www.producthunt.com/products/nuv1",
+    "date": "2026-12-15",
     "tags": [
       "Product Launch"
     ],
@@ -120,11 +120,11 @@
     "id": 10
   },
   {
-    "title": "Alrighty",
-    "summary": "New product launch on Product Hunt: Alrighty",
+    "title": "Tabbit",
+    "summary": "New product launch on Product Hunt: Tabbit",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/alrighty",
-    "date": "2026-12-10",
+    "url": "https://www.producthunt.com/products/tabbit-3",
+    "date": "2026-12-14",
     "tags": [
       "Product Launch"
     ],
@@ -132,11 +132,11 @@
     "id": 11
   },
   {
-    "title": "Oey! by VoiceTaking",
-    "summary": "New product launch on Product Hunt: Oey! by VoiceTaking",
+    "title": "Duplo",
+    "summary": "New product launch on Product Hunt: Duplo",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/voicetaking",
-    "date": "2026-12-13",
+    "url": "https://www.producthunt.com/products/duplo-2",
+    "date": "2026-12-09",
     "tags": [
       "Product Launch"
     ],
@@ -144,11 +144,11 @@
     "id": 12
   },
   {
-    "title": "Lumier",
-    "summary": "New product launch on Product Hunt: Lumier",
+    "title": "Aglit AI",
+    "summary": "New product launch on Product Hunt: Aglit AI",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/lumier",
-    "date": "2026-12-11",
+    "url": "https://www.producthunt.com/products/aglit-ai",
+    "date": "2026-12-12",
     "tags": [
       "Product Launch"
     ],
@@ -156,11 +156,11 @@
     "id": 13
   },
   {
-    "title": "Instinct app",
-    "summary": "New product launch on Product Hunt: Instinct app",
+    "title": "Yoob",
+    "summary": "New product launch on Product Hunt: Yoob",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/instinct-3",
-    "date": "2026-12-11",
+    "url": "https://www.producthunt.com/products/yoob",
+    "date": "2026-12-08",
     "tags": [
       "Product Launch"
     ],
@@ -169,7 +169,7 @@
   },
   {
     "title": "tiann/iDroid - Open an app. You're in iOS.",
-    "summary": "12311 stars | C++ | Open an app. You're in iOS.",
+    "summary": "13791 stars | C++ | Open an app. You're in iOS.",
     "source": "GitHub Trending",
     "url": "https://github.com/tiann/iDroid",
     "date": "2026-12-09",
@@ -182,7 +182,7 @@
   },
   {
     "title": "51bodila/all-uncensored-ai - Your own uncensored AI on your computer or phone. One command checks your device",
-    "summary": "6489 stars | Python | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "summary": "6942 stars | Python | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
     "source": "GitHub Trending",
     "url": "https://github.com/51bodila/all-uncensored-ai",
     "date": "2026-12-10",
@@ -194,11 +194,11 @@
     "id": 16
   },
   {
-    "title": "RitOnchain/awesome-claude-trading - Curated list of awesome Claude trading resources.",
-    "summary": "4545 stars | Python | Curated list of awesome Claude trading resources.",
+    "title": "walidboulanouar/freefall - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scree",
+    "summary": "4201 stars | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "source": "GitHub Trending",
-    "url": "https://github.com/RitOnchain/awesome-claude-trading",
-    "date": "2026-12-08",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "date": "2026-12-15",
     "tags": [
       "GitHub",
       "Python"
@@ -208,7 +208,7 @@
   },
   {
     "title": "51bodila/quant-trading-math - The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python fu",
-    "summary": "3852 stars | Python | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "summary": "3969 stars | Python | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
     "source": "GitHub Trending",
     "url": "https://github.com/51bodila/quant-trading-math",
     "date": "2026-12-09",
@@ -220,27 +220,27 @@
     "id": 18
   },
   {
-    "title": "anshpay/simbox - Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/",
-    "summary": "3259 stars | Python | Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-    "source": "GitHub Trending",
-    "url": "https://github.com/anshpay/simbox",
-    "date": "2026-12-08",
-    "tags": [
-      "GitHub",
-      "Python"
-    ],
-    "hot": true,
-    "id": 19
-  },
-  {
     "title": "Misakago/langcore-live2d-studio - LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-    "summary": "3181 stars | TypeScript | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+    "summary": "3421 stars | TypeScript | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
     "source": "GitHub Trending",
     "url": "https://github.com/Misakago/langcore-live2d-studio",
     "date": "2026-12-09",
     "tags": [
       "GitHub",
       "TypeScript"
+    ],
+    "hot": true,
+    "id": 19
+  },
+  {
+    "title": "RitOnchain/awesome-free-ai-apis - Curated factory of every free AI API : 89 verified providers, 458 free models & ",
+    "summary": "2930 stars | Python | Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "date": "2026-12-10",
+    "tags": [
+      "GitHub",
+      "Python"
     ],
     "hot": true,
     "id": 20
@@ -324,6 +324,200 @@
     "id": 26
   },
   {
+    "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+    "summary": "467 points | 114 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://vurt.org/articles/leaving-canonical/",
+    "date": "2026-12-13",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 27
+  },
+  {
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "summary": "579 points | 265 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://gravitylinux.org/blog/m4-release/",
+    "date": "2026-12-13",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 28
+  },
+  {
+    "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+    "summary": "107 points | 58 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://lasergrid.app/?from=rd-hn2",
+    "date": "2026-12-11",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 29
+  },
+  {
+    "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+    "summary": "372 points | 164 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+    "date": "2026-12-10",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 30
+  },
+  {
+    "title": "First steps on a new server",
+    "summary": "555 points | 257 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+    "date": "2026-12-13",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 31
+  },
+  {
+    "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+    "summary": "376 points | 151 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+    "date": "2026-12-13",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 32
+  },
+  {
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "summary": "624 points | 201 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "date": "2026-12-12",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 33
+  },
+  {
+    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+    "summary": "304 points | 42 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "date": "2026-12-13",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 34
+  },
+  {
+    "title": "Sunzu",
+    "summary": "New product launch on Product Hunt: Sunzu",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/sunzu",
+    "date": "2026-12-01",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 35
+  },
+  {
+    "title": "Voyager",
+    "summary": "New product launch on Product Hunt: Voyager",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/voyager-8",
+    "date": "2026-12-11",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 36
+  },
+  {
+    "title": "Alrighty",
+    "summary": "New product launch on Product Hunt: Alrighty",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/alrighty",
+    "date": "2026-12-10",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 37
+  },
+  {
+    "title": "Oey! by VoiceTaking",
+    "summary": "New product launch on Product Hunt: Oey! by VoiceTaking",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/voicetaking",
+    "date": "2026-12-13",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 38
+  },
+  {
+    "title": "Lumier",
+    "summary": "New product launch on Product Hunt: Lumier",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/lumier",
+    "date": "2026-12-11",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 39
+  },
+  {
+    "title": "Instinct app",
+    "summary": "New product launch on Product Hunt: Instinct app",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/instinct-3",
+    "date": "2026-12-11",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 40
+  },
+  {
+    "title": "RitOnchain/awesome-claude-trading - Curated list of awesome Claude trading resources.",
+    "summary": "4545 stars | Python | Curated list of awesome Claude trading resources.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "date": "2026-12-08",
+    "tags": [
+      "GitHub",
+      "Python"
+    ],
+    "hot": true,
+    "id": 41
+  },
+  {
+    "title": "anshpay/simbox - Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/",
+    "summary": "3259 stars | Python | Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/anshpay/simbox",
+    "date": "2026-12-08",
+    "tags": [
+      "GitHub",
+      "Python"
+    ],
+    "hot": true,
+    "id": 42
+  },
+  {
     "title": "I found re-used images in Alzheimer's papers",
     "summary": "537 points | 242 comments on Hacker News",
     "source": "Hacker News",
@@ -333,7 +527,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 27
+    "id": 43
   },
   {
     "title": "The extended Riemann hypothesis",
@@ -345,7 +539,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 28
+    "id": 44
   },
   {
     "title": "The abc conjecture [pdf]",
@@ -357,7 +551,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 29
+    "id": 45
   },
   {
     "title": "Cat Petting Simulator",
@@ -369,7 +563,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 30
+    "id": 46
   },
   {
     "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
@@ -381,7 +575,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 31
+    "id": 47
   },
   {
     "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
@@ -393,7 +587,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 32
+    "id": 48
   },
   {
     "title": "How Diplomats See the World",
@@ -405,7 +599,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 33
+    "id": 49
   },
   {
     "title": "Acorn Computers co-founder Chris Curry dies aged 80",
@@ -417,7 +611,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 34
+    "id": 50
   },
   {
     "title": "kotodayori",
@@ -429,7 +623,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 35
+    "id": 51
   },
   {
     "title": "yPrompt",
@@ -441,7 +635,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 36
+    "id": 52
   },
   {
     "title": "Matter Mail",
@@ -453,7 +647,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 37
+    "id": 53
   },
   {
     "title": "ScrubiMail",
@@ -465,7 +659,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 38
+    "id": 54
   },
   {
     "title": "LocalBrief",
@@ -477,7 +671,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 39
+    "id": 55
   },
   {
     "title": "Sitepeel",
@@ -489,7 +683,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 40
+    "id": 56
   },
   {
     "title": "QwenLM/Qwen-SVG - No description",
@@ -502,7 +696,7 @@
       "Code"
     ],
     "hot": true,
-    "id": 41
+    "id": 57
   },
   {
     "title": "GPT-6.3 Astra",
@@ -514,7 +708,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 42
+    "id": 58
   },
   {
     "title": "Show HN: Building a Peer to Peer \"Internet\"",
@@ -526,7 +720,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 43
+    "id": 59
   },
   {
     "title": "Cosmopolitan v5.0",
@@ -534,200 +728,6 @@
     "source": "Hacker News",
     "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
     "date": "2026-12-11",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 44
-  },
-  {
-    "title": "Show HN: I built a retro game console for my kids",
-    "summary": "290 points | 67 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-    "date": "2026-12-10",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 45
-  },
-  {
-    "title": "Portable Markdown – A PDF Alternative",
-    "summary": "449 points | 202 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://portablemarkdown.com",
-    "date": "2026-12-11",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 46
-  },
-  {
-    "title": "Detecting unreported random number generation in scientific papers",
-    "summary": "365 points | 91 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-    "date": "2026-12-11",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 47
-  },
-  {
-    "title": "Jank is being renamed to ClojureNative",
-    "summary": "394 points | 76 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-    "date": "2026-12-11",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 48
-  },
-  {
-    "title": "ScreenFit",
-    "summary": "New product launch on Product Hunt: ScreenFit",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/screenfit",
-    "date": "2026-11-17",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 49
-  },
-  {
-    "title": "GPT-6.3 Astra",
-    "summary": "New product launch on Product Hunt: GPT-6.3 Astra",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/openai",
-    "date": "2026-12-11",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 50
-  },
-  {
-    "title": "Plooi",
-    "summary": "New product launch on Product Hunt: Plooi",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/plooi",
-    "date": "2026-12-02",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 51
-  },
-  {
-    "title": "Tickabee",
-    "summary": "New product launch on Product Hunt: Tickabee",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/tickabee",
-    "date": "2026-11-10",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 52
-  },
-  {
-    "title": "Echoes",
-    "summary": "New product launch on Product Hunt: Echoes",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/echoes-4",
-    "date": "2026-12-07",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 53
-  },
-  {
-    "title": "ScreenRide for Tesla",
-    "summary": "New product launch on Product Hunt: ScreenRide for Tesla",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/screenride-for-tesla",
-    "date": "2026-12-08",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 54
-  },
-  {
-    "title": "HKUDS/Game-Anything - Game-Anything: Play Games. Learn Anything",
-    "summary": "6373 stars | JavaScript | Game-Anything: Play Games. Learn Anything",
-    "source": "GitHub Trending",
-    "url": "https://github.com/HKUDS/Game-Anything",
-    "date": "2026-12-06",
-    "tags": [
-      "GitHub",
-      "JavaScript"
-    ],
-    "hot": true,
-    "id": 55
-  },
-  {
-    "title": "skuza-oss/vodka - VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and deskt",
-    "summary": "4509 stars | HLSL | VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-    "source": "GitHub Trending",
-    "url": "https://github.com/skuza-oss/vodka",
-    "date": "2026-12-06",
-    "tags": [
-      "GitHub",
-      "HLSL"
-    ],
-    "hot": true,
-    "id": 56
-  },
-  {
-    "title": "Is your son an open source AI hacker?",
-    "summary": "590 points | 119 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "date": "2026-12-11",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 57
-  },
-  {
-    "title": "GitLab pushes a prompt injection to every instance",
-    "summary": "680 points | 372 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-    "date": "2026-12-10",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 58
-  },
-  {
-    "title": "Evangelion UI",
-    "summary": "826 points | 147 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://www.ff.bio/ui/evangelion",
-    "date": "2026-12-10",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 59
-  },
-  {
-    "title": "Bring back netbooks please",
-    "summary": "463 points | 446 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://jetgirl.art/bring-back-netbooks-please/",
-    "date": "2026-12-10",
     "tags": [
       "HN"
     ],
