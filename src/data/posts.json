@@ -1,10 +1,10 @@
 [
   {
-    "title": "\"I can't give you that tokenizer\"",
-    "summary": "1252 points | 387 comments on Hacker News",
+    "title": "Starship Caught",
+    "summary": "1162 points | 623 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-    "date": "2026-12-21",
+    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "date": "2026-12-22",
     "tags": [
       "HN"
     ],
@@ -12,11 +12,11 @@
     "id": 1
   },
   {
-    "title": "Opus 5.6 and Sonnet 5.6",
-    "summary": "1072 points | 1219 comments on Hacker News",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "summary": "1362 points | 273 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "date": "2026-12-21",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "date": "2026-12-22",
     "tags": [
       "HN"
     ],
@@ -24,11 +24,11 @@
     "id": 2
   },
   {
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "summary": "559 points | 228 comments on Hacker News",
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "summary": "387 points | 172 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://commontraces.org/",
-    "date": "2026-12-21",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "date": "2026-12-22",
     "tags": [
       "HN"
     ],
@@ -36,47 +36,47 @@
     "id": 3
   },
   {
-    "title": "Pi Roam",
-    "summary": "744 points | 214 comments on Hacker News",
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "summary": "190 points | 43 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://pi.dev/roam",
-    "date": "2026-12-21",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 4
-  },
-  {
-    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-    "summary": "41 points | 3 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-    "date": "2026-12-21",
-    "tags": [
-      "HN"
-    ],
-    "hot": false,
-    "id": 5
-  },
-  {
-    "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-    "summary": "74 points | 17 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://mesmer.tools/free-tools/tts-generator",
+    "url": "https://mistral.ai/pricing/",
     "date": "2026-12-22",
     "tags": [
       "HN"
     ],
     "hot": false,
+    "id": 4
+  },
+  {
+    "title": "New York governor vetoes threat to the open web",
+    "summary": "347 points | 91 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "date": "2026-12-21",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 5
+  },
+  {
+    "title": "The Blood programming language",
+    "summary": "372 points | 185 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://github.com/anomalyco/blood",
+    "date": "2026-12-22",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
     "id": 6
   },
   {
-    "title": "Google Antigravity on Android and iOS",
-    "summary": "415 points | 146 comments on Hacker News",
+    "title": "Linux on Apple Silicon M1-M6",
+    "summary": "782 points | 654 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://antigravity.google/blog/antigravity-mobile/",
-    "date": "2026-12-21",
+    "url": "https://aurorasilicon.org/",
+    "date": "2026-12-22",
     "tags": [
       "HN"
     ],
@@ -84,22 +84,22 @@
     "id": 7
   },
   {
-    "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
-    "summary": "25 points | 9 comments on Hacker News",
+    "title": "Endometriosis: A cancer-like phenomenon",
+    "summary": "509 points | 169 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://github.com/vjeux/slean",
-    "date": "2026-12-20",
+    "url": "https://www.intechopen.com/chapters/1241764",
+    "date": "2026-12-22",
     "tags": [
       "HN"
     ],
-    "hot": false,
+    "hot": true,
     "id": 8
   },
   {
-    "title": "Suno Spin",
-    "summary": "New product launch on Product Hunt: Suno Spin",
+    "title": "Higgsfield Anime Studio",
+    "summary": "New product launch on Product Hunt: Higgsfield Anime Studio",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/suno",
+    "url": "https://www.producthunt.com/products/higgsfield",
     "date": "2026-12-21",
     "tags": [
       "Product Launch"
@@ -108,11 +108,11 @@
     "id": 9
   },
   {
-    "title": "WhatsUp",
-    "summary": "New product launch on Product Hunt: WhatsUp",
+    "title": "Utsumana",
+    "summary": "New product launch on Product Hunt: Utsumana",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/whatsup",
-    "date": "2026-12-20",
+    "url": "https://www.producthunt.com/products/utsumana",
+    "date": "2026-12-17",
     "tags": [
       "Product Launch"
     ],
@@ -120,11 +120,11 @@
     "id": 10
   },
   {
-    "title": "SEO MCP by Screpy",
-    "summary": "New product launch on Product Hunt: SEO MCP by Screpy",
+    "title": "Abralo",
+    "summary": "New product launch on Product Hunt: Abralo",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/screpy",
-    "date": "2026-12-20",
+    "url": "https://www.producthunt.com/products/abralo",
+    "date": "2026-12-15",
     "tags": [
       "Product Launch"
     ],
@@ -132,11 +132,11 @@
     "id": 11
   },
   {
-    "title": "Pitch MCP",
-    "summary": "New product launch on Product Hunt: Pitch MCP",
+    "title": "Claude Opus 5.6",
+    "summary": "New product launch on Product Hunt: Claude Opus 5.6",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/pitch",
-    "date": "2026-11-20",
+    "url": "https://www.producthunt.com/products/claude",
+    "date": "2026-12-21",
     "tags": [
       "Product Launch"
     ],
@@ -144,11 +144,11 @@
     "id": 12
   },
   {
-    "title": "Descript Expand Frame & Erase",
-    "summary": "New product launch on Product Hunt: Descript Expand Frame & Erase",
+    "title": "Muse Network by Meta",
+    "summary": "New product launch on Product Hunt: Muse Network by Meta",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/descript",
-    "date": "2026-12-20",
+    "url": "https://www.producthunt.com/products/muse-by-meta",
+    "date": "2026-12-21",
     "tags": [
       "Product Launch"
     ],
@@ -156,10 +156,10 @@
     "id": 13
   },
   {
-    "title": "Readwise Books",
-    "summary": "New product launch on Product Hunt: Readwise Books",
+    "title": "Matty",
+    "summary": "New product launch on Product Hunt: Matty",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/readwise",
+    "url": "https://www.producthunt.com/products/matty-2",
     "date": "2026-12-21",
     "tags": [
       "Product Launch"
@@ -169,7 +169,7 @@
   },
   {
     "title": "anthropics/rattle - No description",
-    "summary": "30107 stars | Rust | ",
+    "summary": "31646 stars | Rust | ",
     "source": "GitHub Trending",
     "url": "https://github.com/anthropics/rattle",
     "date": "2026-12-17",
@@ -182,7 +182,7 @@
   },
   {
     "title": "the-shop/mitnc - MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone exc",
-    "summary": "20090 stars | Unknown | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "summary": "22263 stars | Unknown | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "source": "GitHub Trending",
     "url": "https://github.com/the-shop/mitnc",
     "date": "2026-12-19",
@@ -195,7 +195,7 @@
   },
   {
     "title": "jonathanmuller/NoModem - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a soft",
-    "summary": "9764 stars | C | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scann",
+    "summary": "10651 stars | C | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scan",
     "source": "GitHub Trending",
     "url": "https://github.com/jonathanmuller/NoModem",
     "date": "2026-12-17",
@@ -207,21 +207,8 @@
     "id": 17
   },
   {
-    "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release - Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPad",
-    "summary": "2898 stars | C++ | Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-    "source": "GitHub Trending",
-    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-    "date": "2026-12-16",
-    "tags": [
-      "GitHub",
-      "C++"
-    ],
-    "hot": true,
-    "id": 18
-  },
-  {
-    "title": "Bndrwe/bob - 3D modeling, lighting and path tracing for AI agents. 194x faster than Blender o",
-    "summary": "2868 stars | Python | 3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+    "title": "Bndrwe/bob - A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no",
+    "summary": "3108 stars | Python | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "source": "GitHub Trending",
     "url": "https://github.com/Bndrwe/bob",
     "date": "2026-12-18",
@@ -230,17 +217,30 @@
       "Python"
     ],
     "hot": true,
+    "id": 18
+  },
+  {
+    "title": "21ar/open-ui - A curated collection of real-world UI interactions, motion patterns, and design ",
+    "summary": "2801 stars | Python | A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/21ar/open-ui",
+    "date": "2026-12-21",
+    "tags": [
+      "GitHub",
+      "Python"
+    ],
+    "hot": true,
     "id": 19
   },
   {
-    "title": "SirilLM/siri-llm - Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-    "summary": "2536 stars | JavaScript | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+    "title": "julianpatrick73/Anime-AI-Image-Video-Generator - Anime AI image & video generator: create anime characters, chat with them and ge",
+    "summary": "2237 stars | Python | Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g",
     "source": "GitHub Trending",
-    "url": "https://github.com/SirilLM/siri-llm",
-    "date": "2026-12-16",
+    "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+    "date": "2026-12-17",
     "tags": [
       "GitHub",
-      "JavaScript"
+      "Python"
     ],
     "hot": true,
     "id": 20
@@ -324,6 +324,200 @@
     "id": 26
   },
   {
+    "title": "\"I can't give you that tokenizer\"",
+    "summary": "1252 points | 387 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "date": "2026-12-21",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 27
+  },
+  {
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "summary": "1072 points | 1219 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "date": "2026-12-21",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 28
+  },
+  {
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "summary": "559 points | 228 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://commontraces.org/",
+    "date": "2026-12-21",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 29
+  },
+  {
+    "title": "Pi Roam",
+    "summary": "744 points | 214 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://pi.dev/roam",
+    "date": "2026-12-21",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 30
+  },
+  {
+    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+    "summary": "41 points | 3 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+    "date": "2026-12-21",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 31
+  },
+  {
+    "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+    "summary": "74 points | 17 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://mesmer.tools/free-tools/tts-generator",
+    "date": "2026-12-22",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 32
+  },
+  {
+    "title": "Google Antigravity on Android and iOS",
+    "summary": "415 points | 146 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://antigravity.google/blog/antigravity-mobile/",
+    "date": "2026-12-21",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 33
+  },
+  {
+    "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+    "summary": "25 points | 9 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://github.com/vjeux/slean",
+    "date": "2026-12-20",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 34
+  },
+  {
+    "title": "Suno Spin",
+    "summary": "New product launch on Product Hunt: Suno Spin",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/suno",
+    "date": "2026-12-21",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 35
+  },
+  {
+    "title": "WhatsUp",
+    "summary": "New product launch on Product Hunt: WhatsUp",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/whatsup",
+    "date": "2026-12-20",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 36
+  },
+  {
+    "title": "SEO MCP by Screpy",
+    "summary": "New product launch on Product Hunt: SEO MCP by Screpy",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/screpy",
+    "date": "2026-12-20",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 37
+  },
+  {
+    "title": "Pitch MCP",
+    "summary": "New product launch on Product Hunt: Pitch MCP",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/pitch",
+    "date": "2026-11-20",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 38
+  },
+  {
+    "title": "Descript Expand Frame & Erase",
+    "summary": "New product launch on Product Hunt: Descript Expand Frame & Erase",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/descript",
+    "date": "2026-12-20",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 39
+  },
+  {
+    "title": "Readwise Books",
+    "summary": "New product launch on Product Hunt: Readwise Books",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/readwise",
+    "date": "2026-12-21",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 40
+  },
+  {
+    "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release - Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPad",
+    "summary": "2898 stars | C++ | Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+    "source": "GitHub Trending",
+    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "date": "2026-12-16",
+    "tags": [
+      "GitHub",
+      "C++"
+    ],
+    "hot": true,
+    "id": 41
+  },
+  {
+    "title": "SirilLM/siri-llm - Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+    "summary": "2536 stars | JavaScript | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+    "source": "GitHub Trending",
+    "url": "https://github.com/SirilLM/siri-llm",
+    "date": "2026-12-16",
+    "tags": [
+      "GitHub",
+      "JavaScript"
+    ],
+    "hot": true,
+    "id": 42
+  },
+  {
     "title": "I got a live feed of everyone's Gemini chat titles",
     "summary": "528 points | 162 comments on Hacker News",
     "source": "Hacker News",
@@ -333,7 +527,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 27
+    "id": 43
   },
   {
     "title": "Mistral 5 Architecture Notes",
@@ -345,7 +539,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 28
+    "id": 44
   },
   {
     "title": "Show HN: Which way should your coffee lid hole point?",
@@ -357,7 +551,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 29
+    "id": 45
   },
   {
     "title": "We Still Need to Memorise",
@@ -369,7 +563,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 30
+    "id": 46
   },
   {
     "title": "Block Anthropic traffic from your websites",
@@ -381,7 +575,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 31
+    "id": 47
   },
   {
     "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
@@ -393,7 +587,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 32
+    "id": 48
   },
   {
     "title": "Morgen MCP",
@@ -405,7 +599,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 33
+    "id": 49
   },
   {
     "title": "Awake",
@@ -417,7 +611,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 34
+    "id": 50
   },
   {
     "title": "Hue",
@@ -429,7 +623,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 35
+    "id": 51
   },
   {
     "title": "ZizkaDB",
@@ -441,7 +635,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 36
+    "id": 52
   },
   {
     "title": "FolderKlick",
@@ -453,7 +647,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 37
+    "id": 53
   },
   {
     "title": "Rebound Mixtape",
@@ -465,7 +659,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 38
+    "id": 54
   },
   {
     "title": "walidboulanouar/freefall - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scree",
@@ -478,7 +672,7 @@
       "Python"
     ],
     "hot": true,
-    "id": 39
+    "id": 55
   },
   {
     "title": "azakhary/humanoit - Open-source 3D character editor for body and face sculpting, strand-based hair g",
@@ -491,7 +685,7 @@
       "JavaScript"
     ],
     "hot": true,
-    "id": 40
+    "id": 56
   },
   {
     "title": "lymvista/DeskDive - Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & ma",
@@ -504,7 +698,7 @@
       "Rust"
     ],
     "hot": true,
-    "id": 41
+    "id": 57
   },
   {
     "title": "Don't pay Claude API rates",
@@ -516,7 +710,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 42
+    "id": 58
   },
   {
     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -528,7 +722,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 43
+    "id": 59
   },
   {
     "title": "Muse Realtime Voice",
@@ -536,199 +730,6 @@
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/products/meta-ai",
     "date": "2026-12-17",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 44
-  },
-  {
-    "title": "NeedleVox",
-    "summary": "New product launch on Product Hunt: NeedleVox",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/needlevox",
-    "date": "2026-12-10",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 45
-  },
-  {
-    "title": "Botato",
-    "summary": "New product launch on Product Hunt: Botato",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/botato-2",
-    "date": "2026-11-04",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 46
-  },
-  {
-    "title": "ElevenLabs Voice Changer v2",
-    "summary": "New product launch on Product Hunt: ElevenLabs Voice Changer v2",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/elevenlabs",
-    "date": "2026-12-17",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 47
-  },
-  {
-    "title": "polystatus.dev",
-    "summary": "New product launch on Product Hunt: polystatus.dev",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/polylane",
-    "date": "2026-12-15",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 48
-  },
-  {
-    "title": "Helix GTM",
-    "summary": "New product launch on Product Hunt: Helix GTM",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/helix-gtm",
-    "date": "2026-12-07",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 49
-  },
-  {
-    "title": "saadkamal/opensky - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux.",
-    "summary": "6221 stars | JavaScript | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama",
-    "source": "GitHub Trending",
-    "url": "https://github.com/saadkamal/opensky",
-    "date": "2026-12-14",
-    "tags": [
-      "GitHub",
-      "JavaScript"
-    ],
-    "hot": true,
-    "id": 50
-  },
-  {
-    "title": "Anna's Archive Torrent Swarm Triage",
-    "summary": "918 points | 285 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://project-elyx.github.io/ATor/",
-    "date": "2026-12-18",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 51
-  },
-  {
-    "title": "Muse Glimmer 1.5",
-    "summary": "339 points | 105 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://dev.meta.ai/models/muse-glimmer",
-    "date": "2026-12-18",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 52
-  },
-  {
-    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-    "summary": "220 points | 78 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://github.com/V3sr/chonk.cpp",
-    "date": "2026-12-18",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 53
-  },
-  {
-    "title": "GPT‑Live‑1.2 with full-duplex video",
-    "summary": "409 points | 176 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-    "date": "2026-12-18",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 54
-  },
-  {
-    "title": "Gemini Helium",
-    "summary": "630 points | 510 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "date": "2026-12-18",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 55
-  },
-  {
-    "title": "Lies, Damned Lies, and AI Benchmarks",
-    "summary": "494 points | 178 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://hamel.dev/blog/posts/benchmarks/",
-    "date": "2026-12-18",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 56
-  },
-  {
-    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-    "summary": "375 points | 73 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-    "date": "2026-12-18",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 57
-  },
-  {
-    "title": "Radiq",
-    "summary": "New product launch on Product Hunt: Radiq",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/radiq",
-    "date": "2026-12-18",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 58
-  },
-  {
-    "title": "Inflow AI",
-    "summary": "New product launch on Product Hunt: Inflow AI",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/meridian-16",
-    "date": "2026-12-17",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 59
-  },
-  {
-    "title": "Suzu Transcribe",
-    "summary": "New product launch on Product Hunt: Suzu Transcribe",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/suzu-transcribe",
-    "date": "2026-12-18",
     "tags": [
       "Product Launch"
     ],
