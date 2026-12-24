@@ -1,9 +1,9 @@
 [
   {
-    "title": "Starship Caught",
-    "summary": "1162 points | 623 comments on Hacker News",
+    "title": "We are entering the software singularity",
+    "summary": "481 points | 739 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
     "date": "2026-12-22",
     "tags": [
       "HN"
@@ -12,11 +12,11 @@
     "id": 1
   },
   {
-    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-    "summary": "1362 points | 273 comments on Hacker News",
+    "title": "Shellvetica",
+    "summary": "976 points | 135 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://mistral.ai/news/mistral-discovery/",
-    "date": "2026-12-22",
+    "url": "https://eieio.games/shellvetica/",
+    "date": "2026-12-23",
     "tags": [
       "HN"
     ],
@@ -24,11 +24,11 @@
     "id": 2
   },
   {
-    "title": "OpenRouter Introduces \"Verified ZDR\"",
-    "summary": "387 points | 172 comments on Hacker News",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "summary": "372 points | 176 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-    "date": "2026-12-22",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "date": "2026-12-23",
     "tags": [
       "HN"
     ],
@@ -36,23 +36,23 @@
     "id": 3
   },
   {
-    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "summary": "190 points | 43 comments on Hacker News",
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "summary": "320 points | 130 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://mistral.ai/pricing/",
-    "date": "2026-12-22",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "date": "2026-12-23",
     "tags": [
       "HN"
     ],
-    "hot": false,
+    "hot": true,
     "id": 4
   },
   {
-    "title": "New York governor vetoes threat to the open web",
-    "summary": "347 points | 91 comments on Hacker News",
+    "title": "Moonshot Kimi 3.2 Flash",
+    "summary": "491 points | 169 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-    "date": "2026-12-21",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "date": "2026-12-23",
     "tags": [
       "HN"
     ],
@@ -60,11 +60,11 @@
     "id": 5
   },
   {
-    "title": "The Blood programming language",
-    "summary": "372 points | 185 comments on Hacker News",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "summary": "314 points | 96 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://github.com/anomalyco/blood",
-    "date": "2026-12-22",
+    "url": "https://github.com/erfanzar/inferrex",
+    "date": "2026-12-23",
     "tags": [
       "HN"
     ],
@@ -72,35 +72,35 @@
     "id": 6
   },
   {
-    "title": "Linux on Apple Silicon M1-M6",
-    "summary": "782 points | 654 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://aurorasilicon.org/",
-    "date": "2026-12-22",
+    "title": "Pubbles",
+    "summary": "New product launch on Product Hunt: Pubbles",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/pubbles",
+    "date": "2026-12-15",
     "tags": [
-      "HN"
+      "Product Launch"
     ],
-    "hot": true,
+    "hot": false,
     "id": 7
   },
   {
-    "title": "Endometriosis: A cancer-like phenomenon",
-    "summary": "509 points | 169 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://www.intechopen.com/chapters/1241764",
+    "title": "Claude 3D Builds",
+    "summary": "New product launch on Product Hunt: Claude 3D Builds",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/claude",
     "date": "2026-12-22",
     "tags": [
-      "HN"
+      "Product Launch"
     ],
-    "hot": true,
+    "hot": false,
     "id": 8
   },
   {
-    "title": "Higgsfield Anime Studio",
-    "summary": "New product launch on Product Hunt: Higgsfield Anime Studio",
+    "title": "Tabfall",
+    "summary": "New product launch on Product Hunt: Tabfall",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/higgsfield",
-    "date": "2026-12-21",
+    "url": "https://www.producthunt.com/products/tabfall",
+    "date": "2026-12-14",
     "tags": [
       "Product Launch"
     ],
@@ -108,11 +108,11 @@
     "id": 9
   },
   {
-    "title": "Utsumana",
-    "summary": "New product launch on Product Hunt: Utsumana",
+    "title": "GentleMail",
+    "summary": "New product launch on Product Hunt: GentleMail",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/utsumana",
-    "date": "2026-12-17",
+    "url": "https://www.producthunt.com/products/gentlemail",
+    "date": "2026-12-08",
     "tags": [
       "Product Launch"
     ],
@@ -120,11 +120,11 @@
     "id": 10
   },
   {
-    "title": "Abralo",
-    "summary": "New product launch on Product Hunt: Abralo",
+    "title": "SpareScope",
+    "summary": "New product launch on Product Hunt: SpareScope",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/abralo",
-    "date": "2026-12-15",
+    "url": "https://www.producthunt.com/products/sparescope",
+    "date": "2026-12-22",
     "tags": [
       "Product Launch"
     ],
@@ -132,11 +132,11 @@
     "id": 11
   },
   {
-    "title": "Claude Opus 5.6",
-    "summary": "New product launch on Product Hunt: Claude Opus 5.6",
+    "title": "Browser use Permission Layer for agents",
+    "summary": "New product launch on Product Hunt: Browser use Permission Layer for agents",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/claude",
-    "date": "2026-12-21",
+    "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+    "date": "2026-12-20",
     "tags": [
       "Product Launch"
     ],
@@ -144,45 +144,8 @@
     "id": 12
   },
   {
-    "title": "Muse Network by Meta",
-    "summary": "New product launch on Product Hunt: Muse Network by Meta",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/muse-by-meta",
-    "date": "2026-12-21",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 13
-  },
-  {
-    "title": "Matty",
-    "summary": "New product launch on Product Hunt: Matty",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/matty-2",
-    "date": "2026-12-21",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 14
-  },
-  {
-    "title": "anthropics/rattle - No description",
-    "summary": "31646 stars | Rust | ",
-    "source": "GitHub Trending",
-    "url": "https://github.com/anthropics/rattle",
-    "date": "2026-12-17",
-    "tags": [
-      "GitHub",
-      "Rust"
-    ],
-    "hot": true,
-    "id": 15
-  },
-  {
     "title": "the-shop/mitnc - MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone exc",
-    "summary": "22263 stars | Unknown | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "summary": "23568 stars | Unknown | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "source": "GitHub Trending",
     "url": "https://github.com/the-shop/mitnc",
     "date": "2026-12-19",
@@ -191,37 +154,11 @@
       "Code"
     ],
     "hot": true,
-    "id": 16
-  },
-  {
-    "title": "jonathanmuller/NoModem - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a soft",
-    "summary": "10651 stars | C | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scan",
-    "source": "GitHub Trending",
-    "url": "https://github.com/jonathanmuller/NoModem",
-    "date": "2026-12-17",
-    "tags": [
-      "GitHub",
-      "C"
-    ],
-    "hot": true,
-    "id": 17
-  },
-  {
-    "title": "Bndrwe/bob - A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no",
-    "summary": "3108 stars | Python | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-    "source": "GitHub Trending",
-    "url": "https://github.com/Bndrwe/bob",
-    "date": "2026-12-18",
-    "tags": [
-      "GitHub",
-      "Python"
-    ],
-    "hot": true,
-    "id": 18
+    "id": 13
   },
   {
     "title": "21ar/open-ui - A curated collection of real-world UI interactions, motion patterns, and design ",
-    "summary": "2801 stars | Python | A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "summary": "3699 stars | Python | A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
     "source": "GitHub Trending",
     "url": "https://github.com/21ar/open-ui",
     "date": "2026-12-21",
@@ -230,20 +167,59 @@
       "Python"
     ],
     "hot": true,
-    "id": 19
+    "id": 14
   },
   {
-    "title": "julianpatrick73/Anime-AI-Image-Video-Generator - Anime AI image & video generator: create anime characters, chat with them and ge",
-    "summary": "2237 stars | Python | Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g",
+    "title": "Bndrwe/bob - A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no",
+    "summary": "3549 stars | Python | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "source": "GitHub Trending",
-    "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-    "date": "2026-12-17",
+    "url": "https://github.com/Bndrwe/bob",
+    "date": "2026-12-18",
     "tags": [
       "GitHub",
       "Python"
     ],
     "hot": true,
-    "id": 20
+    "id": 15
+  },
+  {
+    "title": "khanhduytran0/3uFPSync - Standalone script to install 3uTools' FairPlay creds to device, allow permasigni",
+    "summary": "2091 stars | Python | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "source": "GitHub Trending",
+    "url": "https://github.com/khanhduytran0/3uFPSync",
+    "date": "2026-12-19",
+    "tags": [
+      "GitHub",
+      "Python"
+    ],
+    "hot": true,
+    "id": 16
+  },
+  {
+    "title": "PycKamil/skyfall - A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It un",
+    "summary": "2058 stars | Swift | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/PycKamil/skyfall",
+    "date": "2026-12-19",
+    "tags": [
+      "GitHub",
+      "Swift"
+    ],
+    "hot": true,
+    "id": 17
+  },
+  {
+    "title": "Sudhendra/pretrain-index - Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges,",
+    "summary": "1776 stars | TypeScript | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+    "source": "GitHub Trending",
+    "url": "https://github.com/Sudhendra/pretrain-index",
+    "date": "2026-12-19",
+    "tags": [
+      "GitHub",
+      "TypeScript"
+    ],
+    "hot": true,
+    "id": 18
   },
   {
     "title": "#283 – Making $8k/mo Targeting $100M/yr with Lukas and Liz Hermann of StageTimer.io",
@@ -256,7 +232,7 @@
       "Indie Dev"
     ],
     "hot": false,
-    "id": 21
+    "id": 19
   },
   {
     "title": "#282 – Media vs Tech, Twitter Monsters, and Making Millions From Content with Steph Smith of a16z",
@@ -269,7 +245,7 @@
       "Indie Dev"
     ],
     "hot": false,
-    "id": 22
+    "id": 20
   },
   {
     "title": "#281 – Seth Godin on Indie Hacking, Doing Hard Things, and Finding Significance in a Changing World",
@@ -282,7 +258,7 @@
       "Indie Dev"
     ],
     "hot": false,
-    "id": 23
+    "id": 21
   },
   {
     "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
@@ -295,7 +271,7 @@
       "Career"
     ],
     "hot": false,
-    "id": 24
+    "id": 22
   },
   {
     "title": "The Pulse: new gig offers devs $150-$250/hour to train AI models",
@@ -308,7 +284,7 @@
       "Career"
     ],
     "hot": false,
-    "id": 25
+    "id": 23
   },
   {
     "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
@@ -321,7 +297,202 @@
       "Career"
     ],
     "hot": false,
+    "id": 24
+  },
+  {
+    "title": "Starship Caught",
+    "summary": "1162 points | 623 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "date": "2026-12-22",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 25
+  },
+  {
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "summary": "1362 points | 273 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "date": "2026-12-22",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
     "id": 26
+  },
+  {
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "summary": "387 points | 172 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "date": "2026-12-22",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 27
+  },
+  {
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "summary": "190 points | 43 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://mistral.ai/pricing/",
+    "date": "2026-12-22",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 28
+  },
+  {
+    "title": "New York governor vetoes threat to the open web",
+    "summary": "347 points | 91 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "date": "2026-12-21",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 29
+  },
+  {
+    "title": "The Blood programming language",
+    "summary": "372 points | 185 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://github.com/anomalyco/blood",
+    "date": "2026-12-22",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 30
+  },
+  {
+    "title": "Linux on Apple Silicon M1-M6",
+    "summary": "782 points | 654 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://aurorasilicon.org/",
+    "date": "2026-12-22",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 31
+  },
+  {
+    "title": "Endometriosis: A cancer-like phenomenon",
+    "summary": "509 points | 169 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.intechopen.com/chapters/1241764",
+    "date": "2026-12-22",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 32
+  },
+  {
+    "title": "Higgsfield Anime Studio",
+    "summary": "New product launch on Product Hunt: Higgsfield Anime Studio",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/higgsfield",
+    "date": "2026-12-21",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 33
+  },
+  {
+    "title": "Utsumana",
+    "summary": "New product launch on Product Hunt: Utsumana",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/utsumana",
+    "date": "2026-12-17",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 34
+  },
+  {
+    "title": "Abralo",
+    "summary": "New product launch on Product Hunt: Abralo",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/abralo",
+    "date": "2026-12-15",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 35
+  },
+  {
+    "title": "Muse Network by Meta",
+    "summary": "New product launch on Product Hunt: Muse Network by Meta",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/muse-by-meta",
+    "date": "2026-12-21",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 36
+  },
+  {
+    "title": "Matty",
+    "summary": "New product launch on Product Hunt: Matty",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/matty-2",
+    "date": "2026-12-21",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 37
+  },
+  {
+    "title": "anthropics/rattle - No description",
+    "summary": "31646 stars | Rust | ",
+    "source": "GitHub Trending",
+    "url": "https://github.com/anthropics/rattle",
+    "date": "2026-12-17",
+    "tags": [
+      "GitHub",
+      "Rust"
+    ],
+    "hot": true,
+    "id": 38
+  },
+  {
+    "title": "jonathanmuller/NoModem - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a soft",
+    "summary": "10651 stars | C | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scan",
+    "source": "GitHub Trending",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "date": "2026-12-17",
+    "tags": [
+      "GitHub",
+      "C"
+    ],
+    "hot": true,
+    "id": 39
+  },
+  {
+    "title": "julianpatrick73/Anime-AI-Image-Video-Generator - Anime AI image & video generator: create anime characters, chat with them and ge",
+    "summary": "2237 stars | Python | Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g",
+    "source": "GitHub Trending",
+    "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+    "date": "2026-12-17",
+    "tags": [
+      "GitHub",
+      "Python"
+    ],
+    "hot": true,
+    "id": 40
   },
   {
     "title": "\"I can't give you that tokenizer\"",
@@ -333,7 +504,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 27
+    "id": 41
   },
   {
     "title": "Opus 5.6 and Sonnet 5.6",
@@ -345,7 +516,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 28
+    "id": 42
   },
   {
     "title": "Upload your agent logs to accelerate open-source LLM research",
@@ -357,7 +528,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 29
+    "id": 43
   },
   {
     "title": "Pi Roam",
@@ -369,7 +540,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 30
+    "id": 44
   },
   {
     "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
@@ -381,7 +552,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 31
+    "id": 45
   },
   {
     "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
@@ -393,7 +564,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 32
+    "id": 46
   },
   {
     "title": "Google Antigravity on Android and iOS",
@@ -405,7 +576,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 33
+    "id": 47
   },
   {
     "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
@@ -417,7 +588,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 34
+    "id": 48
   },
   {
     "title": "Suno Spin",
@@ -429,7 +600,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 35
+    "id": 49
   },
   {
     "title": "WhatsUp",
@@ -441,7 +612,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 36
+    "id": 50
   },
   {
     "title": "SEO MCP by Screpy",
@@ -453,7 +624,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 37
+    "id": 51
   },
   {
     "title": "Pitch MCP",
@@ -465,7 +636,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 38
+    "id": 52
   },
   {
     "title": "Descript Expand Frame & Erase",
@@ -477,7 +648,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 39
+    "id": 53
   },
   {
     "title": "Readwise Books",
@@ -489,7 +660,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 40
+    "id": 54
   },
   {
     "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release - Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPad",
@@ -502,7 +673,7 @@
       "C++"
     ],
     "hot": true,
-    "id": 41
+    "id": 55
   },
   {
     "title": "SirilLM/siri-llm - Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
@@ -515,7 +686,7 @@
       "JavaScript"
     ],
     "hot": true,
-    "id": 42
+    "id": 56
   },
   {
     "title": "I got a live feed of everyone's Gemini chat titles",
@@ -527,7 +698,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 43
+    "id": 57
   },
   {
     "title": "Mistral 5 Architecture Notes",
@@ -539,7 +710,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 44
+    "id": 58
   },
   {
     "title": "Show HN: Which way should your coffee lid hole point?",
@@ -551,7 +722,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 45
+    "id": 59
   },
   {
     "title": "We Still Need to Memorise",
@@ -563,177 +734,6 @@
       "HN"
     ],
     "hot": true,
-    "id": 46
-  },
-  {
-    "title": "Block Anthropic traffic from your websites",
-    "summary": "1415 points | 607 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://github.com/LEXUGE/robotic",
-    "date": "2026-12-20",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 47
-  },
-  {
-    "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-    "summary": "210 points | 67 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://mightycamera.com/pro",
-    "date": "2026-12-17",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 48
-  },
-  {
-    "title": "Morgen MCP",
-    "summary": "New product launch on Product Hunt: Morgen MCP",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/morgen",
-    "date": "2026-12-10",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 49
-  },
-  {
-    "title": "Awake",
-    "summary": "New product launch on Product Hunt: Awake",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/awake-6",
-    "date": "2026-12-15",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 50
-  },
-  {
-    "title": "Hue",
-    "summary": "New product launch on Product Hunt: Hue",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/hue-5",
-    "date": "2026-12-17",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 51
-  },
-  {
-    "title": "ZizkaDB",
-    "summary": "New product launch on Product Hunt: ZizkaDB",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/zizka-ai",
-    "date": "2026-12-07",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 52
-  },
-  {
-    "title": "FolderKlick",
-    "summary": "New product launch on Product Hunt: FolderKlick",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/folderklick",
-    "date": "2026-12-17",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 53
-  },
-  {
-    "title": "Rebound Mixtape",
-    "summary": "New product launch on Product Hunt: Rebound Mixtape",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/rebound-mixtape",
-    "date": "2026-12-01",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 54
-  },
-  {
-    "title": "walidboulanouar/freefall - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scree",
-    "summary": "36408 stars | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "source": "GitHub Trending",
-    "url": "https://github.com/walidboulanouar/freefall",
-    "date": "2026-12-15",
-    "tags": [
-      "GitHub",
-      "Python"
-    ],
-    "hot": true,
-    "id": 55
-  },
-  {
-    "title": "azakhary/humanoit - Open-source 3D character editor for body and face sculpting, strand-based hair g",
-    "summary": "5523 stars | JavaScript | Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-    "source": "GitHub Trending",
-    "url": "https://github.com/azakhary/humanoit",
-    "date": "2026-12-15",
-    "tags": [
-      "GitHub",
-      "JavaScript"
-    ],
-    "hot": true,
-    "id": 56
-  },
-  {
-    "title": "lymvista/DeskDive - Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & ma",
-    "summary": "4565 stars | Rust | Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-    "source": "GitHub Trending",
-    "url": "https://github.com/lymvista/DeskDive",
-    "date": "2026-12-15",
-    "tags": [
-      "GitHub",
-      "Rust"
-    ],
-    "hot": true,
-    "id": 57
-  },
-  {
-    "title": "Don't pay Claude API rates",
-    "summary": "457 points | 219 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "date": "2026-12-19",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 58
-  },
-  {
-    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "summary": "2080 points | 727 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://twitter.com/mark_k/status/2134189805395120497",
-    "date": "2026-12-19",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 59
-  },
-  {
-    "title": "Muse Realtime Voice",
-    "summary": "New product launch on Product Hunt: Muse Realtime Voice",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/meta-ai",
-    "date": "2026-12-17",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
     "id": 60
   }
 ]
