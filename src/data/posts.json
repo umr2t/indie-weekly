@@ -1,10 +1,10 @@
 [
   {
-    "title": "Open-source AI backers are organizing for a Washington fight",
-    "summary": "1170 points | 406 comments on Hacker News",
+    "title": "Freenet 1.0",
+    "summary": "819 points | 275 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-    "date": "2026-12-23",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "date": "2026-12-25",
     "tags": [
       "HN"
     ],
@@ -12,11 +12,11 @@
     "id": 1
   },
   {
-    "title": "Getting Started with Open Models",
-    "summary": "801 points | 111 comments on Hacker News",
+    "title": "Inference Cooperative",
+    "summary": "307 points | 111 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-    "date": "2026-12-21",
+    "url": "https://docs.inference.coop/",
+    "date": "2026-12-25",
     "tags": [
       "HN"
     ],
@@ -24,23 +24,23 @@
     "id": 2
   },
   {
-    "title": "Backdoor in upstream anacron since Dec 2025",
-    "summary": "375 points | 97 comments on Hacker News",
+    "title": "I Built a Ruby Compiler",
+    "summary": "111 points | 63 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-    "date": "2026-12-24",
+    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "date": "2026-12-25",
     "tags": [
       "HN"
     ],
-    "hot": true,
+    "hot": false,
     "id": 3
   },
   {
-    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "summary": "445 points | 211 comments on Hacker News",
+    "title": "The Grug Brained Developer (2022)",
+    "summary": "592 points | 194 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-    "date": "2026-12-24",
+    "url": "https://grugbrain.dev/",
+    "date": "2026-12-25",
     "tags": [
       "HN"
     ],
@@ -48,11 +48,11 @@
     "id": 4
   },
   {
-    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-    "summary": "709 points | 1034 comments on Hacker News",
+    "title": "Found a backdoor on my NixOS laptop",
+    "summary": "537 points | 422 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-    "date": "2026-12-24",
+    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "date": "2026-12-25",
     "tags": [
       "HN"
     ],
@@ -60,11 +60,11 @@
     "id": 5
   },
   {
-    "title": "Show HN: Say Sans – see how English sounds",
-    "summary": "185 points | 95 comments on Hacker News",
+    "title": "Bash is the only tool a coding agent needs",
+    "summary": "82 points | 74 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://adam.am/saysans/",
-    "date": "2026-12-23",
+    "url": "https://ytimesy.com/blog/bash-only",
+    "date": "2026-12-26",
     "tags": [
       "HN"
     ],
@@ -72,35 +72,35 @@
     "id": 6
   },
   {
-    "title": "Shellvetica",
-    "summary": "1351 points | 165 comments on Hacker News",
+    "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+    "summary": "72 points | 10 comments on Hacker News",
     "source": "Hacker News",
-    "url": "https://eieio.games/shellvetica/",
-    "date": "2026-12-23",
+    "url": "https://github.com/italianconcerto/roguelm",
+    "date": "2026-12-25",
     "tags": [
       "HN"
     ],
-    "hot": true,
+    "hot": false,
     "id": 7
   },
   {
-    "title": "I built a live commentator for my kids' table hockey game",
-    "summary": "110 points | 19 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+    "title": "Apps in ElevenCreative",
+    "summary": "New product launch on Product Hunt: Apps in ElevenCreative",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
     "date": "2026-12-24",
     "tags": [
-      "HN"
+      "Product Launch"
     ],
     "hot": false,
     "id": 8
   },
   {
-    "title": "git.gp",
-    "summary": "New product launch on Product Hunt: git.gp",
+    "title": "Comilla",
+    "summary": "New product launch on Product Hunt: Comilla",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/git-gp",
-    "date": "2026-12-21",
+    "url": "https://www.producthunt.com/products/comilla",
+    "date": "2026-12-24",
     "tags": [
       "Product Launch"
     ],
@@ -108,11 +108,11 @@
     "id": 9
   },
   {
-    "title": "n8n Werk",
-    "summary": "New product launch on Product Hunt: n8n Werk",
+    "title": "Vercel Drives",
+    "summary": "New product launch on Product Hunt: Vercel Drives",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/n8n-io",
-    "date": "2026-12-23",
+    "url": "https://www.producthunt.com/products/vercel",
+    "date": "2026-12-24",
     "tags": [
       "Product Launch"
     ],
@@ -120,11 +120,11 @@
     "id": 10
   },
   {
-    "title": "PlainReq",
-    "summary": "New product launch on Product Hunt: PlainReq",
+    "title": "Neutrino-2",
+    "summary": "New product launch on Product Hunt: Neutrino-2",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/plainreq",
-    "date": "2026-12-24",
+    "url": "https://www.producthunt.com/products/neutrino-2",
+    "date": "2026-12-25",
     "tags": [
       "Product Launch"
     ],
@@ -132,11 +132,11 @@
     "id": 11
   },
   {
-    "title": "Fastdive",
-    "summary": "New product launch on Product Hunt: Fastdive",
+    "title": "HeyMint",
+    "summary": "New product launch on Product Hunt: HeyMint",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/fastdive",
-    "date": "2026-12-23",
+    "url": "https://www.producthunt.com/products/hey-mint",
+    "date": "2026-12-24",
     "tags": [
       "Product Launch"
     ],
@@ -144,11 +144,11 @@
     "id": 12
   },
   {
-    "title": "Prismfold",
-    "summary": "New product launch on Product Hunt: Prismfold",
+    "title": "Pushary for Partners",
+    "summary": "New product launch on Product Hunt: Pushary for Partners",
     "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/prismfold",
-    "date": "2026-12-23",
+    "url": "https://www.producthunt.com/products/pushary",
+    "date": "2026-12-14",
     "tags": [
       "Product Launch"
     ],
@@ -156,85 +156,8 @@
     "id": 13
   },
   {
-    "title": "Flights by The Weather Channel",
-    "summary": "New product launch on Product Hunt: Flights by The Weather Channel",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
-    "date": "2026-12-23",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 14
-  },
-  {
-    "title": "the-shop/mitnc - MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone exc",
-    "summary": "24228 stars | Unknown | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-    "source": "GitHub Trending",
-    "url": "https://github.com/the-shop/mitnc",
-    "date": "2026-12-19",
-    "tags": [
-      "GitHub",
-      "Code"
-    ],
-    "hot": true,
-    "id": 15
-  },
-  {
-    "title": "21ar/open-ui - A curated collection of real-world UI interactions, motion patterns, and design ",
-    "summary": "4285 stars | Python | A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-    "source": "GitHub Trending",
-    "url": "https://github.com/21ar/open-ui",
-    "date": "2026-12-21",
-    "tags": [
-      "GitHub",
-      "Python"
-    ],
-    "hot": true,
-    "id": 16
-  },
-  {
-    "title": "PycKamil/skyfall - A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It un",
-    "summary": "2694 stars | Swift | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-    "source": "GitHub Trending",
-    "url": "https://github.com/PycKamil/skyfall",
-    "date": "2026-12-19",
-    "tags": [
-      "GitHub",
-      "Swift"
-    ],
-    "hot": true,
-    "id": 17
-  },
-  {
-    "title": "khanhduytran0/3uFPSync - Standalone script to install 3uTools' FairPlay creds to device, allow permasigni",
-    "summary": "2164 stars | Python | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-    "source": "GitHub Trending",
-    "url": "https://github.com/khanhduytran0/3uFPSync",
-    "date": "2026-12-19",
-    "tags": [
-      "GitHub",
-      "Python"
-    ],
-    "hot": true,
-    "id": 18
-  },
-  {
-    "title": "cvhris144/uncensored-ai-photo-video-generators - Completely uncensored AI image & video generator for adults (18+) with natural v",
-    "summary": "2107 stars | Unknown | Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
-    "source": "GitHub Trending",
-    "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
-    "date": "2026-12-24",
-    "tags": [
-      "GitHub",
-      "Code"
-    ],
-    "hot": true,
-    "id": 19
-  },
-  {
     "title": "yetone/alma - AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a",
-    "summary": "1955 stars | Go | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "summary": "5143 stars | Go | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
     "source": "GitHub Trending",
     "url": "https://github.com/yetone/alma",
     "date": "2026-12-24",
@@ -243,7 +166,72 @@
       "Go"
     ],
     "hot": true,
-    "id": 20
+    "id": 14
+  },
+  {
+    "title": "21ar/open-ui - A curated collection of real-world UI interactions, motion patterns, and design ",
+    "summary": "4706 stars | Python | A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/21ar/open-ui",
+    "date": "2026-12-21",
+    "tags": [
+      "GitHub",
+      "Python"
+    ],
+    "hot": true,
+    "id": 15
+  },
+  {
+    "title": "fursonek/smooth - A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "summary": "3128 stars | Rust | A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "source": "GitHub Trending",
+    "url": "https://github.com/fursonek/smooth",
+    "date": "2026-12-24",
+    "tags": [
+      "GitHub",
+      "Rust"
+    ],
+    "hot": true,
+    "id": 16
+  },
+  {
+    "title": "cvhris144/uncensored-ai-photo-video-generators - Completely uncensored AI image & video generator for adults (18+) with natural v",
+    "summary": "2604 stars | Unknown | Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+    "source": "GitHub Trending",
+    "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+    "date": "2026-12-24",
+    "tags": [
+      "GitHub",
+      "Code"
+    ],
+    "hot": true,
+    "id": 17
+  },
+  {
+    "title": "vunokfertoas/codex-jailbreak - Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex",
+    "summary": "1581 stars | Python | Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+    "source": "GitHub Trending",
+    "url": "https://github.com/vunokfertoas/codex-jailbreak",
+    "date": "2026-12-21",
+    "tags": [
+      "GitHub",
+      "Python"
+    ],
+    "hot": true,
+    "id": 18
+  },
+  {
+    "title": "adaptyteam/paywall-expert - Claude Code skill for paywall and pricing decisions: ship, hold or roll back, wi",
+    "summary": "1203 stars | Python | Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "date": "2026-12-24",
+    "tags": [
+      "GitHub",
+      "Python"
+    ],
+    "hot": true,
+    "id": 19
   },
   {
     "title": "#283 – Making $8k/mo Targeting $100M/yr with Lukas and Liz Hermann of StageTimer.io",
@@ -256,7 +244,7 @@
       "Indie Dev"
     ],
     "hot": false,
-    "id": 21
+    "id": 20
   },
   {
     "title": "#282 – Media vs Tech, Twitter Monsters, and Making Millions From Content with Steph Smith of a16z",
@@ -269,7 +257,7 @@
       "Indie Dev"
     ],
     "hot": false,
-    "id": 22
+    "id": 21
   },
   {
     "title": "#281 – Seth Godin on Indie Hacking, Doing Hard Things, and Finding Significance in a Changing World",
@@ -282,7 +270,7 @@
       "Indie Dev"
     ],
     "hot": false,
-    "id": 23
+    "id": 22
   },
   {
     "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
@@ -295,7 +283,7 @@
       "Career"
     ],
     "hot": false,
-    "id": 24
+    "id": 23
   },
   {
     "title": "The Pulse: new gig offers devs $150-$250/hour to train AI models",
@@ -308,7 +296,7 @@
       "Career"
     ],
     "hot": false,
-    "id": 25
+    "id": 24
   },
   {
     "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
@@ -321,7 +309,214 @@
       "Career"
     ],
     "hot": false,
+    "id": 25
+  },
+  {
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "summary": "1170 points | 406 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "date": "2026-12-23",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
     "id": 26
+  },
+  {
+    "title": "Getting Started with Open Models",
+    "summary": "801 points | 111 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "date": "2026-12-21",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 27
+  },
+  {
+    "title": "Backdoor in upstream anacron since Dec 2025",
+    "summary": "375 points | 97 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "date": "2026-12-24",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 28
+  },
+  {
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "summary": "445 points | 211 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "date": "2026-12-24",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 29
+  },
+  {
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "summary": "709 points | 1034 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "date": "2026-12-24",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 30
+  },
+  {
+    "title": "Show HN: Say Sans – see how English sounds",
+    "summary": "185 points | 95 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://adam.am/saysans/",
+    "date": "2026-12-23",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 31
+  },
+  {
+    "title": "Shellvetica",
+    "summary": "1351 points | 165 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://eieio.games/shellvetica/",
+    "date": "2026-12-23",
+    "tags": [
+      "HN"
+    ],
+    "hot": true,
+    "id": 32
+  },
+  {
+    "title": "I built a live commentator for my kids' table hockey game",
+    "summary": "110 points | 19 comments on Hacker News",
+    "source": "Hacker News",
+    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+    "date": "2026-12-24",
+    "tags": [
+      "HN"
+    ],
+    "hot": false,
+    "id": 33
+  },
+  {
+    "title": "git.gp",
+    "summary": "New product launch on Product Hunt: git.gp",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/git-gp",
+    "date": "2026-12-21",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 34
+  },
+  {
+    "title": "n8n Werk",
+    "summary": "New product launch on Product Hunt: n8n Werk",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/n8n-io",
+    "date": "2026-12-23",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 35
+  },
+  {
+    "title": "PlainReq",
+    "summary": "New product launch on Product Hunt: PlainReq",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/plainreq",
+    "date": "2026-12-24",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 36
+  },
+  {
+    "title": "Fastdive",
+    "summary": "New product launch on Product Hunt: Fastdive",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/fastdive",
+    "date": "2026-12-23",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 37
+  },
+  {
+    "title": "Prismfold",
+    "summary": "New product launch on Product Hunt: Prismfold",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/prismfold",
+    "date": "2026-12-23",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 38
+  },
+  {
+    "title": "Flights by The Weather Channel",
+    "summary": "New product launch on Product Hunt: Flights by The Weather Channel",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+    "date": "2026-12-23",
+    "tags": [
+      "Product Launch"
+    ],
+    "hot": false,
+    "id": 39
+  },
+  {
+    "title": "the-shop/mitnc - MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone exc",
+    "summary": "24228 stars | Unknown | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "source": "GitHub Trending",
+    "url": "https://github.com/the-shop/mitnc",
+    "date": "2026-12-19",
+    "tags": [
+      "GitHub",
+      "Code"
+    ],
+    "hot": true,
+    "id": 40
+  },
+  {
+    "title": "PycKamil/skyfall - A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It un",
+    "summary": "2694 stars | Swift | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+    "source": "GitHub Trending",
+    "url": "https://github.com/PycKamil/skyfall",
+    "date": "2026-12-19",
+    "tags": [
+      "GitHub",
+      "Swift"
+    ],
+    "hot": true,
+    "id": 41
+  },
+  {
+    "title": "khanhduytran0/3uFPSync - Standalone script to install 3uTools' FairPlay creds to device, allow permasigni",
+    "summary": "2164 stars | Python | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "source": "GitHub Trending",
+    "url": "https://github.com/khanhduytran0/3uFPSync",
+    "date": "2026-12-19",
+    "tags": [
+      "GitHub",
+      "Python"
+    ],
+    "hot": true,
+    "id": 42
   },
   {
     "title": "We are entering the software singularity",
@@ -333,7 +528,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 27
+    "id": 43
   },
   {
     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
@@ -345,7 +540,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 28
+    "id": 44
   },
   {
     "title": "Beating optimized CUDA with ordinary Rust",
@@ -357,7 +552,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 29
+    "id": 45
   },
   {
     "title": "Moonshot Kimi 3.2 Flash",
@@ -369,7 +564,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 30
+    "id": 46
   },
   {
     "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
@@ -381,7 +576,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 31
+    "id": 47
   },
   {
     "title": "Pubbles",
@@ -393,7 +588,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 32
+    "id": 48
   },
   {
     "title": "Claude 3D Builds",
@@ -405,7 +600,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 33
+    "id": 49
   },
   {
     "title": "Tabfall",
@@ -417,7 +612,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 34
+    "id": 50
   },
   {
     "title": "GentleMail",
@@ -429,7 +624,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 35
+    "id": 51
   },
   {
     "title": "SpareScope",
@@ -441,7 +636,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 36
+    "id": 52
   },
   {
     "title": "Browser use Permission Layer for agents",
@@ -453,7 +648,7 @@
       "Product Launch"
     ],
     "hot": false,
-    "id": 37
+    "id": 53
   },
   {
     "title": "Bndrwe/bob - A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no",
@@ -466,7 +661,7 @@
       "Python"
     ],
     "hot": true,
-    "id": 38
+    "id": 54
   },
   {
     "title": "Sudhendra/pretrain-index - Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges,",
@@ -479,7 +674,7 @@
       "TypeScript"
     ],
     "hot": true,
-    "id": 39
+    "id": 55
   },
   {
     "title": "Starship Caught",
@@ -491,7 +686,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 40
+    "id": 56
   },
   {
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -503,7 +698,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 41
+    "id": 57
   },
   {
     "title": "OpenRouter Introduces \"Verified ZDR\"",
@@ -515,7 +710,7 @@
       "HN"
     ],
     "hot": true,
-    "id": 42
+    "id": 58
   },
   {
     "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
@@ -527,7 +722,7 @@
       "HN"
     ],
     "hot": false,
-    "id": 43
+    "id": 59
   },
   {
     "title": "New York governor vetoes threat to the open web",
@@ -539,201 +734,6 @@
       "HN"
     ],
     "hot": true,
-    "id": 44
-  },
-  {
-    "title": "The Blood programming language",
-    "summary": "372 points | 185 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://github.com/anomalyco/blood",
-    "date": "2026-12-22",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 45
-  },
-  {
-    "title": "Linux on Apple Silicon M1-M6",
-    "summary": "782 points | 654 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://aurorasilicon.org/",
-    "date": "2026-12-22",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 46
-  },
-  {
-    "title": "Endometriosis: A cancer-like phenomenon",
-    "summary": "509 points | 169 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://www.intechopen.com/chapters/1241764",
-    "date": "2026-12-22",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 47
-  },
-  {
-    "title": "Higgsfield Anime Studio",
-    "summary": "New product launch on Product Hunt: Higgsfield Anime Studio",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/higgsfield",
-    "date": "2026-12-21",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 48
-  },
-  {
-    "title": "Utsumana",
-    "summary": "New product launch on Product Hunt: Utsumana",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/utsumana",
-    "date": "2026-12-17",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 49
-  },
-  {
-    "title": "Abralo",
-    "summary": "New product launch on Product Hunt: Abralo",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/abralo",
-    "date": "2026-12-15",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 50
-  },
-  {
-    "title": "Muse Network by Meta",
-    "summary": "New product launch on Product Hunt: Muse Network by Meta",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/muse-by-meta",
-    "date": "2026-12-21",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 51
-  },
-  {
-    "title": "Matty",
-    "summary": "New product launch on Product Hunt: Matty",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/matty-2",
-    "date": "2026-12-21",
-    "tags": [
-      "Product Launch"
-    ],
-    "hot": false,
-    "id": 52
-  },
-  {
-    "title": "anthropics/rattle - No description",
-    "summary": "31646 stars | Rust | ",
-    "source": "GitHub Trending",
-    "url": "https://github.com/anthropics/rattle",
-    "date": "2026-12-17",
-    "tags": [
-      "GitHub",
-      "Rust"
-    ],
-    "hot": true,
-    "id": 53
-  },
-  {
-    "title": "jonathanmuller/NoModem - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a soft",
-    "summary": "10651 stars | C | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scan",
-    "source": "GitHub Trending",
-    "url": "https://github.com/jonathanmuller/NoModem",
-    "date": "2026-12-17",
-    "tags": [
-      "GitHub",
-      "C"
-    ],
-    "hot": true,
-    "id": 54
-  },
-  {
-    "title": "julianpatrick73/Anime-AI-Image-Video-Generator - Anime AI image & video generator: create anime characters, chat with them and ge",
-    "summary": "2237 stars | Python | Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g",
-    "source": "GitHub Trending",
-    "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-    "date": "2026-12-17",
-    "tags": [
-      "GitHub",
-      "Python"
-    ],
-    "hot": true,
-    "id": 55
-  },
-  {
-    "title": "\"I can't give you that tokenizer\"",
-    "summary": "1252 points | 387 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-    "date": "2026-12-21",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 56
-  },
-  {
-    "title": "Opus 5.6 and Sonnet 5.6",
-    "summary": "1072 points | 1219 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "date": "2026-12-21",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 57
-  },
-  {
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "summary": "559 points | 228 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://commontraces.org/",
-    "date": "2026-12-21",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 58
-  },
-  {
-    "title": "Pi Roam",
-    "summary": "744 points | 214 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://pi.dev/roam",
-    "date": "2026-12-21",
-    "tags": [
-      "HN"
-    ],
-    "hot": true,
-    "id": 59
-  },
-  {
-    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-    "summary": "41 points | 3 comments on Hacker News",
-    "source": "Hacker News",
-    "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-    "date": "2026-12-21",
-    "tags": [
-      "HN"
-    ],
-    "hot": false,
     "id": 60
   }
 ]
